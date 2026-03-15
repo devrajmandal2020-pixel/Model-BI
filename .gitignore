@@ -1,0 +1,175 @@
+# ===============================
+
+# GENERAL
+
+# ===============================
+
+.DS_Store
+Thumbs.db
+*.log
+logs/
+*.tmp
+*.temp
+*.swp
+*.swo
+*.pid
+*.seed
+*.pid.lock
+
+# ===============================
+
+# ENVIRONMENT VARIABLES / SECRETS
+
+# ===============================
+
+.env
+.env.*
+*.env
+*.local
+
+# ===============================
+
+# PYTHON / FASTAPI
+
+# ===============================
+
+# Python cache
+
+**pycache**/
+**/**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments (IMPORTANT)
+
+venv/
+.venv/
+env/
+ENV/
+
+# Specific project environments
+
+backend/venv/
+frontend/venv/
+.venv/
+
+# Python build
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing
+
+.pytest_cache/
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Type checking
+
+.mypy_cache/
+.pyright/
+
+# Database
+
+*.db
+*.sqlite3
+
+# ===============================
+
+# NODE / REACT / NPM
+
+# ===============================
+
+# Dependencies
+
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+
+build/
+dist/
+.next/
+out/
+coverage/
+
+# Logs
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cache
+
+.npm
+.eslintcache
+.cache/
+.parcel-cache/
+.vite/
+
+# React
+
+*.tsbuildinfo
+
+# ===============================
+
+# IDE / EDITOR
+
+# ===============================
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ===============================
+
+# OS FILES
+
+# ===============================
+
+Desktop.ini
+$RECYCLE.BIN/
+*~
+
+# ===============================
+
+# DOCKER
+
+# ===============================
+
+docker-compose.override.yml
+Dockerfile.local
+
+# ===============================
+
+# AI / ML PROJECT FILES
+
+# ===============================
+
+models/
+checkpoints/
+wandb/
+mlruns/
+
+# ===============================
+
+# TEMP
+
+# ===============================
+
+tmp/
+temp/
+
+# ===============================
+
+# JUPYTER
+
+# ===============================
+
+.ipynb_checkpoints
