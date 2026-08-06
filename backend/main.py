@@ -2,9 +2,11 @@ import uuid
 import math
 from fastapi import FastAPI, HTTPException, UploadFile, File  # type: ignore
 from fastapi.middleware.cors import CORSMiddleware  # type: ignore
+from fastapi.staticfiles import StaticFiles  # type: ignore
 from pydantic import BaseModel  # type: ignore
 from typing import Optional
 import os
+from pathlib import Path
 from dotenv import load_dotenv  # type: ignore
 
 from database import init_db, execute_query, get_schema, get_table_info, init_db_from_upload  # type: ignore
@@ -235,6 +237,13 @@ async def generate_dashboard(request: QueryRequest):
     }
     # Sanitize to avoid 'Out of range float values are not JSON compliant'
     return _sanitize_for_json(response)
+
+
+# Serve static files (built React app)
+# Check if static directory exists (it will in production, but not in dev)
+static_dir = Path(__file__).parent / "static"
+if static_dir.exists():
+    app.mount("/", StaticFiles(directory=str(static_dir), html=True), name="static")
 
 
 if __name__ == "__main__":
