@@ -3,6 +3,7 @@ import math
 from fastapi import FastAPI, HTTPException, UploadFile, File  # type: ignore
 from fastapi.middleware.cors import CORSMiddleware  # type: ignore
 from fastapi.staticfiles import StaticFiles  # type: ignore
+from fastapi.responses import FileResponse  # type: ignore
 from pydantic import BaseModel  # type: ignore
 from typing import Optional
 import os
@@ -42,19 +43,19 @@ class QueryRequest(BaseModel):
     session_id: Optional[str] = None
 
 
-@app.get("/")
+@app.get("/api/health")
 def read_root():
     return {"status": "ok", "message": "Conversational BI API is running"}
 
 
-@app.get("/schema")
+@app.get("/api/schema")
 def get_current_schema():
     """Return current table schema and sample data."""
     info = get_table_info()
     return info
 
 
-@app.get("/suggestions")
+@app.get("/api/suggestions")
 def get_query_suggestions():
     """Return AI-generated query suggestions based on current schema."""
     schema = get_schema()
@@ -62,7 +63,7 @@ def get_query_suggestions():
     return {"suggestions": suggestions}
 
 
-@app.post("/upload_csv")
+@app.post("/api/upload_csv")
 async def upload_csv(file: UploadFile = File(...)):
     """Upload a CSV file and auto-detect its schema."""
     if not file.filename or not file.filename.endswith(".csv"):
@@ -97,7 +98,7 @@ def _sanitize_for_json(value):
     return value
 
 
-@app.post("/generate_dashboard")
+@app.post("/api/generate_dashboard")
 async def generate_dashboard(request: QueryRequest):
     query = request.query
     session_id = request.session_id
@@ -240,10 +241,27 @@ async def generate_dashboard(request: QueryRequest):
 
 
 # Serve static files (built React app)
-# Check if static directory exists (it will in production, but not in dev)
 static_dir = Path(__file__).parent / "static"
 if static_dir.exists():
-    app.mount("/", StaticFiles(directory=str(static_dir), html=True), name="static")
+    # Mount static files for SPA routing
+    @app.get("/{full_path:path}")
+    async def serve_spa(full_path: str):
+        """Serve SPA - return index.html for non-API routes"""
+        # If it's an API route, let FastAPI handle it
+        if full_path.startswith("api/"):
+            raise HTTPException(status_code=404, detail="Not found")
+        
+        # Try to serve the file
+        file_path = static_dir / full_path
+        if file_path.exists() and file_path.is_file():
+            return FileResponse(file_path)
+        
+        # Fall back to index.html for SPA routing
+        index_path = static_dir / "index.html"
+        if index_path.exists():
+            return FileResponse(index_path)
+        
+        raise HTTPException(status_code=404, detail="Not found")
 
 
 if __name__ == "__main__":
