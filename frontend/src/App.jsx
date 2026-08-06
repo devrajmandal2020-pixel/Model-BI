@@ -5,7 +5,7 @@ import ConversationSidebar from './components/ConversationSidebar';
 import CsvUploader from './components/CsvUploader';
 import { Send, Loader2, Sparkles, Database, Upload, X, Plus, RotateCcw } from 'lucide-react';
 
-const API_BASE = 'http://localhost:8000';
+const API_BASE = import.meta.env.VITE_API_BASE || 'http://localhost:8000';
 
 function generateSessionId() {
   return 'sess-' + Math.random().toString(36).substring(2, 11) + Date.now().toString(36);

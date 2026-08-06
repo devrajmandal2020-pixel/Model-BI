@@ -1,501 +1,501 @@
 order_id,order_date,region,product_category,sub_category,revenue,profit,quantity,discount,customer_segment,ship_mode
-ORD-1001,2023-12-01,East,Electronics,Phones,7119.98,95.42,24,0.3,Consumer,Standard
-ORD-1002,2024-09-02,West,Electronics,Phones,2039.41,0.04,7,0.25,Home Office,Standard
-ORD-1003,2023-07-20,North,Clothing,Pants,859.78,-17.21,23,0.3,Corporate,Standard
-ORD-1004,2024-05-09,West,Accessories,Watches,1013.71,197.68,22,0,Consumer,Economy
-ORD-1005,2024-08-03,North,Electronics,Phones,1404.37,29.06,9,0.2,Corporate,Economy
-ORD-1006,2024-12-20,East,Clothing,Pants,1137.39,-31.59,18,0.3,Consumer,Standard
-ORD-1007,2023-04-25,East,Clothing,Shirts,351.51,107.58,5,0,Corporate,Economy
-ORD-1008,2023-09-18,West,Electronics,Headphones,324.26,47.03,1,0,Home Office,Economy
-ORD-1009,2024-07-16,West,Clothing,Shoes,266.26,78.61,4,0,Home Office,Economy
-ORD-1010,2024-08-25,North,Electronics,Tablets,1892.41,228.55,10,0.3,Consumer,Economy
-ORD-1011,2023-12-11,West,Electronics,Cameras,10601.34,2877.87,23,0,Corporate,Standard
-ORD-1012,2023-12-30,North,Electronics,Cameras,2302.83,232.14,6,0,Consumer,Express
-ORD-1013,2023-07-25,South,Electronics,Phones,3287.54,289.16,19,0.15,Corporate,Standard
-ORD-1014,2024-04-26,North,Electronics,Laptops,680.48,43.64,4,0.2,Consumer,Standard
-ORD-1015,2024-04-05,East,Clothing,Shirts,949.89,113.52,17,0.1,Corporate,Standard
-ORD-1016,2024-07-20,South,Electronics,Headphones,1167.86,223.93,6,0,Corporate,Same Day
-ORD-1017,2023-08-24,East,Clothing,Shoes,49.9,12.92,1,0.1,Corporate,Same Day
-ORD-1018,2023-05-11,North,Furniture,Tables,207.16,53.37,1,0.05,Corporate,Express
-ORD-1019,2023-05-27,West,Furniture,Sofas,2321.2,369.24,16,0.3,Consumer,Same Day
-ORD-1020,2024-05-14,East,Furniture,Desks,2226.27,382.22,11,0,Corporate,Standard
-ORD-1021,2023-05-20,West,Clothing,Shoes,244.18,13.98,6,0.3,Corporate,Standard
-ORD-1022,2023-08-15,East,Clothing,Pants,1253.12,377.32,20,0,Consumer,Standard
-ORD-1023,2024-06-02,North,Electronics,Headphones,4068.66,783.25,13,0,Home Office,Economy
-ORD-1024,2023-04-13,South,Electronics,Laptops,2180.53,117.31,12,0.2,Home Office,Express
-ORD-1025,2023-10-05,East,Clothing,Jackets,374.63,95.41,4,0,Consumer,Express
-ORD-1026,2024-08-21,North,Accessories,Bags,937.12,123.23,24,0,Home Office,Economy
-ORD-1027,2023-02-28,West,Accessories,Jewelry,689.9,87.75,18,0,Home Office,Standard
-ORD-1028,2023-06-30,South,Clothing,Shirts,481.31,62.77,9,0.1,Corporate,Economy
-ORD-1029,2023-08-07,East,Furniture,Sofas,1173.35,144.64,6,0.1,Home Office,Economy
-ORD-1030,2024-01-07,North,Electronics,Cameras,918.05,103.16,4,0,Consumer,Express
-ORD-1031,2023-11-11,South,Accessories,Watches,370.9,110.39,8,0,Home Office,Same Day
-ORD-1032,2023-11-14,East,Clothing,Pants,349.95,47.6,5,0.15,Corporate,Express
-ORD-1033,2023-05-16,South,Furniture,Desks,5296.19,1242.44,25,0.1,Consumer,Standard
-ORD-1034,2024-12-07,East,Accessories,Bags,370.09,62.03,7,0,Consumer,Economy
-ORD-1035,2024-09-06,East,Electronics,Cameras,3713.09,485.42,11,0.1,Corporate,Economy
-ORD-1036,2023-04-13,North,Furniture,Tables,2874.54,432.2,23,0.3,Consumer,Express
-ORD-1037,2023-02-03,West,Electronics,Laptops,4620.42,352.27,20,0.2,Consumer,Standard
-ORD-1038,2024-02-03,West,Furniture,Bookcases,2728.44,421.34,22,0,Corporate,Standard
-ORD-1039,2024-02-29,South,Accessories,Sunglasses,206.57,47.7,8,0.05,Consumer,Express
-ORD-1040,2024-01-08,South,Accessories,Belts,224.28,40.41,10,0.1,Corporate,Same Day
-ORD-1041,2023-02-24,South,Furniture,Chairs,2042.33,245.56,11,0,Consumer,Economy
-ORD-1042,2023-09-28,North,Clothing,Pants,497.42,82.02,8,0.1,Consumer,Economy
-ORD-1043,2023-04-25,East,Accessories,Watches,827.66,184.58,25,0,Corporate,Same Day
-ORD-1044,2024-12-19,South,Electronics,Cameras,2771.81,787.8,6,0.05,Corporate,Express
-ORD-1045,2024-06-04,East,Clothing,Jackets,1343.81,133.87,18,0.1,Corporate,Express
-ORD-1046,2024-11-26,North,Electronics,Headphones,6061.95,1202.95,16,0,Home Office,Standard
-ORD-1047,2023-12-27,East,Clothing,Dresses,2337.21,688.82,22,0.1,Corporate,Standard
-ORD-1048,2023-01-26,East,Electronics,Tablets,435.89,38.98,3,0.3,Consumer,Same Day
-ORD-1049,2024-06-07,East,Clothing,Dresses,1429.26,422.58,18,0,Home Office,Express
-ORD-1050,2024-11-27,South,Furniture,Desks,249.62,39.91,1,0,Home Office,Express
-ORD-1051,2024-08-29,South,Furniture,Chairs,620.7,88.77,5,0.25,Home Office,Same Day
-ORD-1052,2024-07-25,South,Clothing,Jackets,770.71,98.7,14,0.15,Consumer,Standard
-ORD-1053,2024-03-11,South,Furniture,Desks,247.35,41.47,2,0.2,Home Office,Express
-ORD-1054,2023-03-03,South,Accessories,Sunglasses,417.24,3.04,14,0.25,Home Office,Same Day
-ORD-1055,2024-08-19,North,Furniture,Desks,1528.55,377.06,11,0.2,Corporate,Economy
-ORD-1056,2023-07-25,South,Furniture,Sofas,1323.69,297.48,7,0.15,Corporate,Express
-ORD-1057,2024-02-09,North,Electronics,Laptops,2629.81,598.16,13,0.15,Consumer,Express
-ORD-1058,2023-09-13,South,Clothing,Shoes,51.06,9.33,1,0.1,Home Office,Same Day
-ORD-1059,2023-04-14,South,Furniture,Chairs,4192.29,1461.92,22,0,Home Office,Same Day
-ORD-1060,2024-03-08,North,Clothing,Shoes,1623.67,529.29,21,0,Consumer,Standard
-ORD-1061,2023-03-17,North,Accessories,Sunglasses,697.19,77.05,22,0,Consumer,Economy
-ORD-1062,2023-11-27,East,Furniture,Bookcases,5649.1,971.61,22,0,Corporate,Express
-ORD-1063,2023-04-17,West,Clothing,Shoes,266.43,53.23,4,0.05,Corporate,Express
-ORD-1064,2023-07-29,West,Clothing,Jackets,1132.7,169.64,24,0,Home Office,Economy
-ORD-1065,2023-07-14,South,Furniture,Desks,3581.74,367.52,20,0,Consumer,Same Day
-ORD-1066,2024-07-28,East,Electronics,Phones,2722.94,437.48,11,0.25,Corporate,Standard
-ORD-1067,2024-10-08,East,Clothing,Jackets,496.34,63.12,7,0,Home Office,Same Day
-ORD-1068,2024-10-09,East,Clothing,Jackets,1219.11,372.07,15,0,Corporate,Same Day
-ORD-1069,2023-10-09,South,Electronics,Headphones,5116.79,1265.72,18,0,Corporate,Economy
-ORD-1070,2023-04-22,West,Furniture,Desks,921.02,168.07,8,0.3,Corporate,Economy
-ORD-1071,2023-10-02,South,Accessories,Belts,443.75,87.62,8,0,Consumer,Same Day
-ORD-1072,2024-01-04,East,Furniture,Bookcases,3058.19,811.16,20,0,Home Office,Standard
-ORD-1073,2024-05-18,North,Electronics,Tablets,858.57,56.36,5,0.3,Consumer,Standard
-ORD-1074,2024-06-27,East,Electronics,Tablets,1505.38,235.88,5,0,Corporate,Economy
-ORD-1075,2023-06-27,South,Furniture,Sofas,770.15,231.53,3,0,Corporate,Economy
-ORD-1076,2024-09-03,East,Clothing,Pants,996.93,162.78,12,0.1,Home Office,Standard
-ORD-1077,2023-02-26,South,Clothing,Jackets,138.95,11.91,4,0.1,Corporate,Same Day
-ORD-1078,2024-10-13,West,Furniture,Desks,1827.69,344.71,10,0.05,Consumer,Standard
-ORD-1079,2024-01-28,South,Clothing,Pants,1362.86,415.47,24,0,Home Office,Economy
-ORD-1080,2024-11-20,North,Furniture,Sofas,3992.12,701.13,16,0,Consumer,Same Day
-ORD-1081,2024-04-02,West,Clothing,Jackets,1700.14,404.21,24,0,Corporate,Standard
-ORD-1082,2024-11-28,South,Accessories,Bags,784.96,45.45,16,0.1,Home Office,Economy
-ORD-1083,2023-01-28,North,Accessories,Sunglasses,213.09,31.98,8,0.05,Corporate,Same Day
-ORD-1084,2023-02-13,North,Clothing,Shoes,573.59,71.01,12,0.25,Consumer,Express
-ORD-1085,2024-01-27,North,Electronics,Headphones,6098.9,745.56,25,0,Home Office,Standard
-ORD-1086,2024-02-10,East,Accessories,Jewelry,355.41,49.53,13,0,Consumer,Same Day
-ORD-1087,2023-10-21,West,Electronics,Tablets,2249.09,346.87,5,0.05,Home Office,Economy
-ORD-1088,2024-06-15,North,Electronics,Cameras,1649.23,137.88,8,0.05,Consumer,Express
-ORD-1089,2024-02-20,West,Accessories,Sunglasses,272.94,-2.98,13,0.3,Consumer,Same Day
-ORD-1090,2023-06-24,North,Clothing,Jackets,57.39,12.86,1,0.15,Corporate,Express
-ORD-1091,2023-12-12,South,Accessories,Jewelry,1566.69,429.34,24,0.05,Corporate,Standard
-ORD-1092,2023-01-02,West,Accessories,Belts,104.58,4.9,4,0.2,Corporate,Same Day
-ORD-1093,2023-10-26,North,Electronics,Laptops,5151.84,201.25,19,0.25,Consumer,Express
-ORD-1094,2023-02-13,South,Furniture,Sofas,3818.56,684.67,25,0,Consumer,Economy
-ORD-1095,2023-08-13,North,Furniture,Chairs,5248.17,554.9,22,0.1,Home Office,Standard
-ORD-1096,2024-10-23,South,Electronics,Tablets,3860.22,523.39,14,0.2,Corporate,Same Day
-ORD-1097,2023-09-11,East,Electronics,Phones,4971.5,1008.37,15,0.15,Consumer,Standard
-ORD-1098,2024-11-08,South,Furniture,Chairs,3590.98,24.97,19,0.3,Corporate,Economy
-ORD-1099,2023-04-27,West,Electronics,Laptops,396.16,121.41,1,0,Consumer,Economy
-ORD-1100,2024-10-05,South,Accessories,Belts,191.54,2.97,6,0.2,Consumer,Economy
-ORD-1101,2024-10-14,South,Clothing,Jackets,620.34,94.28,10,0.15,Consumer,Express
-ORD-1102,2024-07-20,North,Furniture,Tables,1375.33,159.81,9,0.2,Consumer,Standard
-ORD-1103,2023-05-25,East,Electronics,Phones,2578.53,798.84,7,0,Home Office,Standard
-ORD-1104,2024-01-06,East,Accessories,Jewelry,111.72,16.84,4,0,Home Office,Express
-ORD-1105,2024-10-14,South,Accessories,Jewelry,215.13,53.01,4,0,Home Office,Standard
-ORD-1106,2024-12-24,South,Furniture,Desks,4851.36,586.52,16,0,Corporate,Economy
-ORD-1107,2023-09-26,West,Accessories,Jewelry,675.42,144.41,18,0.2,Corporate,Same Day
-ORD-1108,2023-12-10,West,Furniture,Desks,2741.71,150.39,12,0.3,Home Office,Economy
-ORD-1109,2023-08-23,South,Clothing,Jackets,838.02,229.69,20,0.1,Consumer,Same Day
-ORD-1110,2024-05-09,West,Furniture,Desks,481.22,64.49,4,0.25,Home Office,Express
-ORD-1111,2023-10-05,North,Furniture,Chairs,2927.76,753.64,16,0.1,Consumer,Economy
-ORD-1112,2023-12-05,South,Clothing,Dresses,1719.21,425.32,20,0.2,Consumer,Express
-ORD-1113,2024-10-04,North,Furniture,Chairs,3290.44,478.98,21,0.25,Consumer,Express
-ORD-1114,2023-05-29,East,Clothing,Jackets,956.09,297.46,17,0,Consumer,Express
-ORD-1115,2023-12-13,North,Accessories,Jewelry,979.92,179.41,23,0,Home Office,Economy
-ORD-1116,2024-03-09,West,Electronics,Headphones,6823.73,1674.37,19,0.05,Corporate,Same Day
-ORD-1117,2023-01-23,East,Clothing,Dresses,187.07,20.65,4,0,Home Office,Economy
-ORD-1118,2023-11-09,West,Furniture,Tables,1382.61,310.13,6,0.2,Consumer,Same Day
-ORD-1119,2023-03-02,North,Electronics,Cameras,251.07,65.47,1,0,Home Office,Standard
-ORD-1120,2024-01-07,East,Furniture,Sofas,708.81,55.66,6,0.25,Home Office,Express
-ORD-1121,2023-06-09,East,Clothing,Shoes,342.09,68.54,7,0.2,Consumer,Economy
-ORD-1122,2024-05-28,West,Clothing,Pants,1302.54,222.07,22,0,Corporate,Express
-ORD-1123,2024-07-08,South,Electronics,Laptops,1582.44,208.06,8,0.15,Consumer,Economy
-ORD-1124,2024-06-30,South,Clothing,Shirts,1354.62,298.01,17,0,Consumer,Standard
-ORD-1125,2023-11-03,North,Electronics,Phones,4057.02,745.76,18,0.25,Home Office,Standard
-ORD-1126,2023-09-29,South,Accessories,Sunglasses,153.35,24.55,4,0.2,Consumer,Same Day
-ORD-1127,2024-09-15,North,Clothing,Shoes,566.54,19.15,8,0.2,Consumer,Standard
-ORD-1128,2023-11-15,West,Electronics,Cameras,3245.57,-85.97,13,0.3,Consumer,Standard
-ORD-1129,2024-08-19,East,Furniture,Sofas,2593.81,446.42,17,0.3,Consumer,Express
-ORD-1130,2023-11-26,South,Electronics,Phones,1868.35,316.03,7,0.05,Consumer,Economy
-ORD-1131,2024-07-25,East,Accessories,Jewelry,159.65,30.36,5,0.2,Corporate,Economy
-ORD-1132,2024-10-31,South,Clothing,Dresses,780.63,254.61,9,0,Home Office,Economy
-ORD-1133,2024-05-30,West,Furniture,Chairs,3524.85,156.22,21,0.15,Home Office,Economy
-ORD-1134,2023-09-25,East,Accessories,Jewelry,646.5,81.71,16,0,Corporate,Same Day
-ORD-1135,2024-08-01,East,Furniture,Bookcases,3690.23,1226.57,20,0,Consumer,Standard
-ORD-1136,2023-06-02,South,Clothing,Shirts,994.43,280.07,19,0.1,Corporate,Express
-ORD-1137,2023-11-23,South,Clothing,Dresses,1780.25,425.85,22,0.15,Home Office,Same Day
-ORD-1138,2023-10-05,West,Accessories,Jewelry,396.05,48.95,9,0.25,Corporate,Economy
-ORD-1139,2023-09-02,East,Accessories,Watches,302.81,105.67,8,0,Consumer,Economy
-ORD-1140,2023-10-08,West,Electronics,Headphones,3010.02,301.66,9,0,Consumer,Express
-ORD-1141,2023-09-07,West,Accessories,Belts,399.79,95.62,10,0.15,Corporate,Same Day
-ORD-1142,2023-12-12,North,Clothing,Pants,1908.25,298.26,20,0,Consumer,Same Day
-ORD-1143,2024-04-06,West,Electronics,Laptops,5557.55,817.37,22,0,Consumer,Economy
-ORD-1144,2024-01-07,North,Furniture,Tables,3809.71,347.54,23,0.15,Corporate,Standard
-ORD-1145,2023-04-25,South,Clothing,Pants,1272.21,231.11,22,0,Consumer,Express
-ORD-1146,2023-11-25,East,Clothing,Shoes,212.63,66.16,2,0,Corporate,Express
-ORD-1147,2023-02-23,East,Electronics,Headphones,496.5,156.5,2,0,Consumer,Same Day
-ORD-1148,2024-02-18,East,Electronics,Laptops,4842.69,500.23,21,0.1,Home Office,Same Day
-ORD-1149,2023-12-06,West,Accessories,Belts,805.2,188.16,11,0.05,Consumer,Same Day
-ORD-1150,2023-11-05,South,Clothing,Pants,1099.9,62.07,16,0.15,Corporate,Economy
-ORD-1151,2024-06-01,West,Clothing,Shirts,410.49,38.89,10,0.2,Consumer,Express
-ORD-1152,2023-10-17,East,Furniture,Tables,899.43,165.43,5,0.1,Home Office,Express
-ORD-1153,2023-09-15,East,Clothing,Dresses,1025.57,348.23,12,0,Consumer,Standard
-ORD-1154,2024-09-19,North,Furniture,Desks,1609.42,214.13,7,0.15,Corporate,Express
-ORD-1155,2023-08-23,East,Electronics,Headphones,4421.09,1419.08,17,0,Corporate,Economy
-ORD-1156,2024-01-17,North,Electronics,Headphones,1490.49,315.08,9,0,Consumer,Same Day
-ORD-1157,2024-09-05,North,Clothing,Shoes,574.27,89.4,10,0.15,Consumer,Same Day
-ORD-1158,2023-04-14,West,Electronics,Laptops,2610.8,-128.59,10,0.3,Consumer,Standard
-ORD-1159,2024-07-29,North,Furniture,Sofas,2115.05,54.82,14,0.25,Home Office,Standard
-ORD-1160,2023-06-03,North,Accessories,Bags,783.03,167.84,20,0,Consumer,Same Day
-ORD-1161,2023-08-14,West,Clothing,Shoes,898.62,120.32,21,0.15,Home Office,Express
-ORD-1162,2024-08-11,South,Electronics,Laptops,2972.79,415.74,13,0,Corporate,Standard
-ORD-1163,2024-12-20,North,Accessories,Watches,1052.68,213.49,24,0.15,Corporate,Same Day
-ORD-1164,2024-07-19,South,Accessories,Watches,90.81,5.24,3,0.25,Home Office,Same Day
-ORD-1165,2024-03-04,East,Accessories,Watches,270.56,13.74,11,0.15,Consumer,Express
-ORD-1166,2023-04-24,West,Accessories,Belts,583.39,78.12,16,0.1,Corporate,Standard
-ORD-1167,2023-04-09,East,Furniture,Sofas,2980.94,351.54,15,0.05,Home Office,Express
-ORD-1168,2024-09-13,North,Accessories,Watches,612.15,145.4,18,0,Home Office,Express
-ORD-1169,2023-12-03,East,Clothing,Shirts,1686.75,298.48,16,0,Home Office,Express
-ORD-1170,2023-10-19,East,Clothing,Shoes,47.31,0.8,1,0.3,Corporate,Express
-ORD-1171,2024-06-06,South,Accessories,Jewelry,1029.44,122.73,22,0.1,Consumer,Economy
-ORD-1172,2023-07-29,South,Accessories,Bags,230.99,48.77,6,0,Consumer,Same Day
-ORD-1173,2023-09-18,North,Clothing,Jackets,242.21,25.15,3,0,Corporate,Standard
-ORD-1174,2024-01-07,North,Electronics,Tablets,1969.8,540.84,10,0,Home Office,Same Day
-ORD-1175,2023-05-20,East,Furniture,Chairs,2454.3,667.79,11,0,Home Office,Express
-ORD-1176,2023-01-27,East,Accessories,Watches,217.97,28.53,10,0.15,Corporate,Standard
-ORD-1177,2024-05-02,East,Accessories,Jewelry,268.97,34.81,8,0,Consumer,Standard
-ORD-1178,2024-06-02,West,Furniture,Desks,2930.56,614.45,23,0.25,Consumer,Economy
-ORD-1179,2023-02-05,East,Furniture,Tables,1521.89,113.84,15,0.25,Corporate,Express
-ORD-1180,2023-12-25,South,Electronics,Cameras,655.97,52.86,2,0.2,Corporate,Express
-ORD-1181,2023-12-10,South,Furniture,Chairs,4290.08,1279.11,14,0,Consumer,Same Day
-ORD-1182,2023-09-21,East,Clothing,Shirts,325.0,35.57,5,0.25,Consumer,Economy
-ORD-1183,2023-04-10,South,Furniture,Sofas,2058.03,358.38,13,0,Consumer,Express
-ORD-1184,2023-03-29,North,Clothing,Shirts,406.44,39.88,8,0.15,Corporate,Express
-ORD-1185,2024-01-16,West,Electronics,Headphones,3260.21,830.26,13,0.15,Consumer,Same Day
-ORD-1186,2023-08-09,North,Electronics,Cameras,1061.65,200.49,4,0,Consumer,Same Day
-ORD-1187,2023-09-03,East,Clothing,Dresses,327.15,66.69,5,0.2,Home Office,Standard
-ORD-1188,2023-06-20,North,Accessories,Jewelry,503.98,75.28,18,0.3,Home Office,Same Day
-ORD-1189,2023-09-03,South,Accessories,Sunglasses,246.53,36.59,9,0.3,Home Office,Standard
-ORD-1190,2023-09-19,South,Clothing,Dresses,50.73,13.1,1,0.15,Consumer,Standard
-ORD-1191,2023-01-29,West,Electronics,Laptops,2842.71,330.61,10,0.05,Home Office,Express
-ORD-1192,2023-02-05,West,Accessories,Bags,624.26,130.68,18,0.05,Consumer,Same Day
-ORD-1193,2023-03-24,South,Furniture,Sofas,4232.4,998.74,21,0.1,Corporate,Same Day
-ORD-1194,2023-08-22,North,Electronics,Laptops,6572.7,1261.15,22,0,Corporate,Same Day
-ORD-1195,2024-11-11,West,Electronics,Headphones,2098.17,332.34,8,0.25,Corporate,Economy
-ORD-1196,2024-01-28,East,Clothing,Dresses,1021.02,206.45,16,0,Consumer,Economy
-ORD-1197,2023-11-23,South,Furniture,Tables,3065.88,990.81,14,0,Consumer,Standard
-ORD-1198,2023-05-06,West,Clothing,Shirts,575.9,76.05,10,0.05,Consumer,Economy
-ORD-1199,2024-04-08,East,Furniture,Desks,577.71,86.22,6,0.3,Consumer,Standard
-ORD-1200,2024-02-04,West,Electronics,Cameras,1262.15,255.09,6,0.05,Corporate,Economy
-ORD-1201,2023-08-05,South,Accessories,Sunglasses,598.1,11.35,24,0.3,Corporate,Standard
-ORD-1202,2023-09-24,East,Furniture,Chairs,1953.74,285.51,13,0.3,Corporate,Standard
-ORD-1203,2023-04-05,North,Furniture,Tables,3450.22,794.12,25,0.2,Corporate,Express
-ORD-1204,2023-09-02,South,Clothing,Shirts,1422.66,-13.13,25,0.25,Home Office,Standard
-ORD-1205,2024-12-20,West,Clothing,Dresses,308.06,102.09,4,0,Consumer,Same Day
-ORD-1206,2024-01-05,West,Electronics,Cameras,359.71,65.77,2,0.2,Consumer,Standard
-ORD-1207,2023-08-09,South,Accessories,Watches,511.82,53.24,20,0.2,Corporate,Economy
-ORD-1208,2023-06-02,South,Accessories,Watches,511.14,167.14,11,0,Consumer,Economy
-ORD-1209,2023-06-20,South,Electronics,Laptops,2053.85,418.5,7,0.05,Consumer,Same Day
-ORD-1210,2023-04-15,North,Furniture,Desks,4704.16,1283.47,22,0,Corporate,Express
-ORD-1211,2023-08-26,East,Clothing,Shirts,272.5,39.5,5,0.15,Consumer,Same Day
-ORD-1212,2024-07-03,East,Accessories,Belts,236.2,33.37,11,0.2,Consumer,Express
-ORD-1213,2024-07-28,East,Accessories,Belts,141.36,19.92,4,0.05,Corporate,Economy
-ORD-1214,2024-06-14,North,Accessories,Jewelry,359.56,35.77,11,0.05,Home Office,Same Day
-ORD-1215,2024-06-08,North,Accessories,Watches,255.89,41.24,7,0.2,Corporate,Express
-ORD-1216,2023-01-07,East,Accessories,Sunglasses,100.82,34.83,4,0,Consumer,Express
-ORD-1217,2024-03-04,East,Clothing,Jackets,432.72,114.01,6,0,Consumer,Standard
-ORD-1218,2023-04-26,East,Furniture,Chairs,771.35,37.2,6,0.2,Home Office,Standard
-ORD-1219,2023-06-07,North,Clothing,Jackets,83.66,26.29,1,0,Consumer,Same Day
-ORD-1220,2024-12-03,West,Electronics,Headphones,944.54,181.14,2,0.2,Corporate,Economy
-ORD-1221,2024-09-02,North,Clothing,Dresses,789.54,61.74,12,0.05,Consumer,Express
-ORD-1222,2023-11-06,East,Furniture,Tables,341.82,-5.08,2,0.3,Consumer,Same Day
-ORD-1223,2023-06-20,South,Furniture,Chairs,2596.02,716.26,13,0,Consumer,Same Day
-ORD-1224,2024-03-27,South,Accessories,Watches,45.01,6.74,2,0.2,Home Office,Standard
-ORD-1225,2024-05-24,North,Furniture,Desks,3989.24,338.5,22,0.15,Corporate,Standard
-ORD-1226,2023-02-07,West,Furniture,Sofas,1208.25,216.8,9,0.05,Corporate,Economy
-ORD-1227,2024-06-20,North,Furniture,Desks,1408.45,219.03,7,0,Consumer,Economy
-ORD-1228,2023-12-12,West,Electronics,Phones,6701.77,1088.98,11,0,Consumer,Standard
-ORD-1229,2023-06-21,South,Accessories,Bags,732.23,75.38,19,0,Home Office,Same Day
-ORD-1230,2023-04-13,East,Accessories,Belts,327.69,97.26,11,0,Home Office,Standard
-ORD-1231,2024-02-12,North,Accessories,Belts,566.72,121.36,23,0.25,Corporate,Economy
-ORD-1232,2023-04-10,South,Clothing,Pants,187.16,52.09,3,0.1,Corporate,Express
-ORD-1233,2024-03-23,South,Clothing,Shirts,384.44,-5.88,9,0.25,Home Office,Economy
-ORD-1234,2023-09-26,North,Electronics,Tablets,922.7,127.81,5,0.3,Consumer,Express
-ORD-1235,2023-03-24,South,Furniture,Tables,3384.75,634.44,20,0,Consumer,Express
-ORD-1236,2024-09-21,South,Electronics,Phones,5193.33,520.49,25,0.3,Corporate,Same Day
-ORD-1237,2024-04-22,East,Electronics,Laptops,526.79,179.54,2,0,Home Office,Same Day
-ORD-1238,2024-08-03,South,Furniture,Chairs,133.82,27.52,1,0.25,Corporate,Standard
-ORD-1239,2023-08-03,West,Accessories,Belts,251.1,53.82,7,0,Consumer,Economy
-ORD-1240,2023-10-24,South,Accessories,Jewelry,608.21,117.18,13,0,Consumer,Same Day
-ORD-1241,2024-01-31,West,Clothing,Shirts,265.17,70.45,5,0.05,Consumer,Economy
-ORD-1242,2023-09-17,West,Furniture,Chairs,2995.79,86.64,16,0.15,Home Office,Standard
-ORD-1243,2023-03-04,West,Furniture,Desks,728.9,-5.21,5,0.3,Consumer,Express
-ORD-1244,2023-09-22,West,Electronics,Tablets,7110.07,1466.15,18,0,Home Office,Same Day
-ORD-1245,2024-09-01,West,Electronics,Phones,7213.44,1439.62,23,0,Corporate,Standard
-ORD-1246,2024-06-15,South,Clothing,Shoes,1310.6,89.99,23,0.25,Corporate,Standard
-ORD-1247,2023-08-12,West,Accessories,Watches,108.16,8.84,4,0.3,Home Office,Same Day
-ORD-1248,2023-04-20,West,Clothing,Shoes,1274.08,339.78,23,0.15,Corporate,Same Day
-ORD-1249,2023-01-25,West,Electronics,Headphones,1221.51,186.17,6,0.2,Corporate,Standard
-ORD-1250,2023-03-23,North,Clothing,Pants,704.87,179.49,13,0,Corporate,Standard
-ORD-1251,2024-10-02,East,Clothing,Pants,376.07,77.36,5,0.1,Consumer,Standard
-ORD-1252,2024-03-29,West,Electronics,Laptops,186.33,21.04,1,0.3,Home Office,Standard
-ORD-1253,2023-10-21,West,Furniture,Sofas,2539.0,336.03,15,0.25,Corporate,Same Day
-ORD-1254,2024-07-18,East,Electronics,Tablets,4954.22,814.89,24,0.15,Corporate,Standard
-ORD-1255,2024-01-09,South,Furniture,Bookcases,501.02,47.59,4,0.2,Corporate,Economy
-ORD-1256,2023-11-23,South,Furniture,Sofas,1206.73,100.02,7,0.2,Consumer,Economy
-ORD-1257,2024-08-20,North,Accessories,Watches,242.99,8.15,12,0.3,Consumer,Standard
-ORD-1258,2024-10-29,South,Furniture,Sofas,608.91,112.27,3,0.05,Home Office,Standard
-ORD-1259,2023-03-11,South,Clothing,Dresses,115.69,30.35,2,0.05,Corporate,Same Day
-ORD-1260,2023-08-30,North,Furniture,Bookcases,4293.93,133.45,24,0.25,Consumer,Express
-ORD-1261,2024-12-24,North,Furniture,Sofas,7292.68,1223.87,19,0.05,Home Office,Standard
-ORD-1262,2024-02-05,East,Electronics,Cameras,218.19,57.94,1,0.05,Consumer,Standard
-ORD-1263,2024-03-07,South,Furniture,Sofas,936.9,160.0,7,0.25,Corporate,Express
-ORD-1264,2024-01-03,North,Electronics,Headphones,3267.5,791.43,15,0.15,Corporate,Same Day
-ORD-1265,2024-03-31,West,Clothing,Shoes,596.14,160.35,13,0,Home Office,Express
-ORD-1266,2023-08-06,East,Accessories,Belts,822.1,200.53,22,0.05,Consumer,Economy
-ORD-1267,2023-11-13,South,Accessories,Sunglasses,229.3,38.34,8,0.3,Corporate,Same Day
-ORD-1268,2024-12-13,North,Clothing,Dresses,120.96,19.6,2,0.3,Home Office,Same Day
-ORD-1269,2023-03-23,West,Clothing,Dresses,683.49,144.61,12,0,Home Office,Same Day
-ORD-1270,2023-10-18,West,Electronics,Cameras,626.95,149.33,2,0.05,Home Office,Express
-ORD-1271,2024-04-10,North,Furniture,Desks,2711.04,-2.9,23,0.3,Corporate,Economy
-ORD-1272,2023-05-17,South,Furniture,Chairs,959.02,118.36,5,0.1,Home Office,Standard
-ORD-1273,2023-08-28,West,Clothing,Shirts,880.86,52.96,17,0.15,Corporate,Express
-ORD-1274,2023-11-13,East,Electronics,Phones,4278.93,156.69,15,0.3,Home Office,Standard
-ORD-1275,2024-01-21,East,Accessories,Belts,389.53,64.53,15,0.25,Home Office,Same Day
-ORD-1276,2024-02-19,North,Clothing,Shirts,691.73,135.38,13,0.2,Consumer,Same Day
-ORD-1277,2023-09-29,South,Accessories,Sunglasses,182.63,21.26,4,0,Corporate,Standard
-ORD-1278,2023-09-30,South,Clothing,Pants,566.13,80.81,9,0.05,Consumer,Standard
-ORD-1279,2024-12-13,West,Clothing,Jackets,2027.41,49.55,22,0.2,Corporate,Standard
-ORD-1280,2024-11-06,East,Accessories,Watches,628.76,136.32,11,0,Consumer,Same Day
-ORD-1281,2024-12-09,West,Electronics,Headphones,5958.16,1293.05,16,0.2,Home Office,Same Day
-ORD-1282,2024-04-11,North,Clothing,Jackets,1038.59,105.44,17,0.25,Home Office,Economy
-ORD-1283,2024-11-07,South,Clothing,Shoes,1036.31,161.07,18,0.1,Corporate,Economy
-ORD-1284,2024-07-19,East,Accessories,Sunglasses,611.63,103.59,21,0,Corporate,Economy
-ORD-1285,2024-01-07,North,Clothing,Shirts,783.44,168.14,11,0,Home Office,Economy
-ORD-1286,2023-09-07,South,Furniture,Sofas,6069.6,1862.14,23,0,Corporate,Standard
-ORD-1287,2023-02-05,South,Clothing,Jackets,1057.12,139.96,23,0.15,Consumer,Same Day
-ORD-1288,2023-09-24,East,Accessories,Belts,501.82,81.78,18,0.15,Corporate,Express
-ORD-1289,2024-02-18,West,Electronics,Tablets,2007.78,-46.76,11,0.3,Corporate,Same Day
-ORD-1290,2024-04-22,North,Furniture,Tables,5371.44,744.62,21,0,Consumer,Express
-ORD-1291,2024-05-05,East,Accessories,Sunglasses,211.23,26.95,5,0,Corporate,Express
-ORD-1292,2023-09-26,East,Electronics,Tablets,336.37,79.97,1,0.15,Corporate,Express
-ORD-1293,2023-06-11,West,Furniture,Sofas,1599.37,454.95,10,0,Corporate,Standard
-ORD-1294,2023-11-09,South,Electronics,Tablets,9934.63,2251.17,25,0,Corporate,Standard
-ORD-1295,2023-11-30,West,Clothing,Dresses,824.45,83.25,11,0,Home Office,Economy
-ORD-1296,2024-08-10,West,Furniture,Chairs,3411.19,402.12,20,0.1,Consumer,Standard
-ORD-1297,2024-07-19,South,Accessories,Sunglasses,40.19,2.78,1,0.1,Home Office,Express
-ORD-1298,2023-02-25,East,Accessories,Jewelry,465.54,72.95,25,0.15,Consumer,Standard
-ORD-1299,2024-10-07,West,Electronics,Phones,920.17,273.69,3,0,Consumer,Same Day
-ORD-1300,2023-10-06,North,Accessories,Belts,502.35,139.68,14,0.1,Consumer,Economy
-ORD-1301,2024-05-11,West,Electronics,Tablets,3355.52,727.57,12,0.25,Corporate,Economy
-ORD-1302,2023-09-15,North,Furniture,Desks,2920.43,369.47,16,0.25,Home Office,Same Day
-ORD-1303,2024-12-27,East,Electronics,Phones,8769.22,591.97,22,0.15,Corporate,Standard
-ORD-1304,2024-11-15,West,Furniture,Chairs,161.04,20.77,1,0.25,Home Office,Economy
-ORD-1305,2023-10-29,South,Accessories,Bags,305.63,40.66,7,0,Consumer,Standard
-ORD-1306,2023-06-28,North,Clothing,Shirts,334.62,8.68,6,0.2,Home Office,Express
-ORD-1307,2024-05-23,West,Furniture,Bookcases,1264.06,196.85,8,0.15,Home Office,Economy
-ORD-1308,2024-01-07,South,Clothing,Shirts,746.16,53.94,20,0.15,Home Office,Standard
-ORD-1309,2023-09-30,East,Electronics,Cameras,519.01,130.17,2,0.1,Home Office,Express
-ORD-1310,2024-10-21,North,Furniture,Chairs,2869.04,644.5,10,0,Consumer,Same Day
-ORD-1311,2023-02-03,West,Accessories,Bags,183.67,19.55,6,0,Home Office,Same Day
-ORD-1312,2023-07-19,South,Clothing,Dresses,635.64,131.8,12,0,Consumer,Standard
-ORD-1313,2023-08-17,East,Electronics,Phones,3647.3,530.69,17,0.3,Home Office,Same Day
-ORD-1314,2023-08-10,East,Clothing,Shirts,715.23,135.21,14,0.25,Corporate,Standard
-ORD-1315,2024-12-12,South,Electronics,Laptops,9677.15,3008.35,22,0,Consumer,Express
-ORD-1316,2024-03-22,West,Accessories,Bags,544.33,8.05,20,0.25,Consumer,Standard
-ORD-1317,2024-07-04,East,Furniture,Tables,590.22,196.62,3,0,Corporate,Express
-ORD-1318,2023-01-29,North,Accessories,Bags,55.76,8.38,2,0.2,Consumer,Standard
-ORD-1319,2024-12-01,North,Clothing,Pants,220.82,37.69,2,0,Home Office,Standard
-ORD-1320,2024-09-26,East,Clothing,Jackets,352.66,20.88,5,0.25,Corporate,Standard
-ORD-1321,2024-05-30,West,Electronics,Laptops,1278.68,174.76,5,0.3,Consumer,Economy
-ORD-1322,2023-12-20,North,Clothing,Dresses,2033.16,399.55,19,0,Consumer,Economy
-ORD-1323,2023-11-09,South,Electronics,Phones,4719.89,577.08,13,0.1,Home Office,Standard
-ORD-1324,2023-01-03,North,Furniture,Chairs,436.0,24.67,4,0.25,Corporate,Same Day
-ORD-1325,2023-11-19,East,Electronics,Tablets,2477.35,219.86,8,0.1,Consumer,Economy
-ORD-1326,2023-07-15,South,Electronics,Laptops,3117.02,746.88,12,0,Home Office,Standard
-ORD-1327,2023-04-28,North,Accessories,Jewelry,540.71,104.71,22,0.25,Consumer,Standard
-ORD-1328,2023-04-05,East,Clothing,Shirts,724.57,189.56,12,0.15,Corporate,Economy
-ORD-1329,2024-05-10,North,Electronics,Laptops,1161.16,325.22,4,0,Consumer,Same Day
-ORD-1330,2023-08-20,West,Electronics,Headphones,1481.35,329.36,5,0.15,Home Office,Economy
-ORD-1331,2023-09-28,West,Electronics,Phones,439.21,20.94,2,0.25,Consumer,Express
-ORD-1332,2024-06-05,West,Clothing,Jackets,234.25,41.88,3,0,Consumer,Economy
-ORD-1333,2023-04-04,South,Electronics,Laptops,4991.77,452.77,20,0.15,Consumer,Same Day
-ORD-1334,2024-08-02,North,Electronics,Tablets,207.04,51.24,1,0.1,Consumer,Express
-ORD-1335,2024-01-14,South,Clothing,Pants,705.66,246.52,12,0,Consumer,Same Day
-ORD-1336,2023-11-30,West,Accessories,Watches,635.84,128.76,12,0.05,Consumer,Same Day
-ORD-1337,2024-08-11,East,Furniture,Chairs,870.1,45.48,7,0.25,Corporate,Same Day
-ORD-1338,2023-02-09,East,Clothing,Dresses,195.06,38.94,4,0,Corporate,Express
-ORD-1339,2023-01-08,East,Clothing,Shirts,704.74,1.39,15,0.3,Consumer,Express
-ORD-1340,2024-05-19,East,Clothing,Pants,1216.54,52.44,20,0.25,Corporate,Same Day
-ORD-1341,2023-03-19,South,Clothing,Jackets,950.85,282.83,20,0,Consumer,Standard
-ORD-1342,2024-05-09,East,Accessories,Sunglasses,43.41,3.11,2,0.25,Corporate,Economy
-ORD-1343,2024-07-29,West,Electronics,Laptops,6485.06,625.74,19,0.05,Corporate,Express
-ORD-1344,2023-03-27,West,Accessories,Watches,251.25,44.83,6,0.1,Corporate,Express
-ORD-1345,2023-10-01,West,Clothing,Shirts,55.61,4.6,1,0.05,Home Office,Express
-ORD-1346,2024-02-05,North,Clothing,Pants,638.04,73.66,17,0.3,Home Office,Express
-ORD-1347,2024-03-29,South,Clothing,Shirts,1087.0,288.97,17,0.05,Home Office,Standard
-ORD-1348,2024-07-25,West,Electronics,Tablets,5087.15,1529.5,20,0,Corporate,Standard
-ORD-1349,2024-10-15,South,Furniture,Bookcases,3168.76,921.34,14,0,Corporate,Express
-ORD-1350,2023-04-06,North,Accessories,Jewelry,638.75,35.36,22,0.3,Corporate,Express
-ORD-1351,2023-06-13,South,Electronics,Phones,2464.74,42.52,10,0.25,Home Office,Economy
-ORD-1352,2024-10-31,South,Accessories,Watches,488.2,153.28,13,0.05,Corporate,Express
-ORD-1353,2024-07-26,North,Clothing,Pants,1109.2,98.27,18,0.15,Corporate,Standard
-ORD-1354,2024-11-29,North,Electronics,Phones,1848.14,643.17,5,0,Corporate,Same Day
-ORD-1355,2023-09-12,South,Electronics,Tablets,5708.96,738.8,19,0,Consumer,Same Day
-ORD-1356,2023-11-19,West,Electronics,Phones,1798.63,67.12,5,0.25,Corporate,Express
-ORD-1357,2024-12-25,West,Accessories,Jewelry,677.52,219.77,10,0.05,Consumer,Same Day
-ORD-1358,2024-09-10,East,Accessories,Jewelry,27.94,5.23,1,0.2,Home Office,Same Day
-ORD-1359,2024-03-07,East,Accessories,Bags,170.21,0.96,9,0.3,Home Office,Standard
-ORD-1360,2024-02-16,East,Clothing,Pants,1276.87,101.94,21,0.05,Corporate,Economy
-ORD-1361,2023-11-12,West,Furniture,Sofas,2351.73,718.89,11,0,Corporate,Standard
-ORD-1362,2024-02-14,West,Accessories,Watches,23.46,4.46,1,0.1,Home Office,Express
-ORD-1363,2024-04-12,West,Accessories,Sunglasses,294.57,90.65,7,0,Home Office,Standard
-ORD-1364,2024-03-10,South,Electronics,Laptops,3887.69,134.67,25,0.25,Corporate,Economy
-ORD-1365,2024-04-24,West,Furniture,Chairs,3775.53,1195.02,18,0,Consumer,Standard
-ORD-1366,2023-06-29,South,Accessories,Sunglasses,1145.14,168.05,24,0,Corporate,Economy
-ORD-1367,2024-05-28,West,Electronics,Phones,2335.64,375.08,7,0,Home Office,Express
-ORD-1368,2023-02-17,South,Electronics,Phones,3441.55,303.82,22,0.05,Corporate,Express
-ORD-1369,2024-12-05,West,Clothing,Dresses,989.27,80.46,12,0.05,Consumer,Economy
-ORD-1370,2024-04-05,South,Furniture,Tables,1285.66,225.1,6,0,Corporate,Express
-ORD-1371,2023-10-01,North,Clothing,Shirts,384.14,43.72,5,0.15,Home Office,Standard
-ORD-1372,2023-04-12,South,Clothing,Shoes,594.02,84.58,12,0.3,Corporate,Economy
-ORD-1373,2023-02-11,North,Furniture,Chairs,2402.89,798.44,15,0,Consumer,Economy
-ORD-1374,2024-07-21,South,Accessories,Sunglasses,196.51,62.95,7,0.05,Home Office,Standard
-ORD-1375,2023-03-03,West,Accessories,Belts,28.71,2.7,1,0.25,Consumer,Economy
-ORD-1376,2023-05-22,West,Accessories,Bags,845.54,112.54,19,0,Corporate,Economy
-ORD-1377,2023-04-26,East,Clothing,Pants,626.92,101.21,12,0,Home Office,Economy
-ORD-1378,2024-04-09,East,Accessories,Bags,374.62,68.4,18,0.3,Consumer,Economy
-ORD-1379,2024-07-23,South,Furniture,Sofas,2324.96,241.75,12,0,Corporate,Express
-ORD-1380,2024-03-06,South,Electronics,Tablets,183.23,50.25,1,0.1,Corporate,Standard
-ORD-1381,2023-12-20,East,Clothing,Jackets,795.11,164.07,8,0.1,Corporate,Standard
-ORD-1382,2023-12-18,East,Electronics,Headphones,5234.19,1082.09,11,0,Home Office,Standard
-ORD-1383,2023-02-06,North,Clothing,Dresses,668.87,210.19,10,0,Corporate,Economy
-ORD-1384,2024-04-09,East,Furniture,Tables,4134.43,888.52,21,0.1,Home Office,Same Day
-ORD-1385,2024-10-11,East,Electronics,Cameras,2968.49,436.56,10,0.25,Home Office,Standard
-ORD-1386,2023-04-13,West,Accessories,Jewelry,386.71,96.5,8,0.05,Corporate,Standard
-ORD-1387,2024-06-13,South,Furniture,Sofas,3520.61,612.49,19,0.2,Consumer,Economy
-ORD-1388,2024-09-23,South,Accessories,Bags,248.71,34.71,8,0.1,Consumer,Standard
-ORD-1389,2024-06-03,East,Accessories,Jewelry,411.19,-4.0,12,0.25,Home Office,Express
-ORD-1390,2024-11-15,West,Accessories,Jewelry,999.61,109.25,17,0,Home Office,Standard
-ORD-1391,2023-09-11,East,Electronics,Tablets,949.05,198.12,3,0.25,Corporate,Standard
-ORD-1392,2023-11-08,South,Furniture,Sofas,2309.9,356.72,8,0,Consumer,Standard
-ORD-1393,2024-05-31,West,Electronics,Headphones,2977.87,143.32,13,0.3,Corporate,Economy
-ORD-1394,2023-06-24,South,Accessories,Sunglasses,1023.7,290.5,25,0.1,Home Office,Economy
-ORD-1395,2023-02-01,South,Electronics,Headphones,2919.93,292.92,24,0.3,Corporate,Express
-ORD-1396,2024-08-31,East,Clothing,Shirts,887.78,75.4,19,0.2,Home Office,Express
-ORD-1397,2024-06-06,East,Clothing,Pants,160.77,20.69,2,0,Consumer,Standard
-ORD-1398,2023-05-29,East,Furniture,Chairs,159.83,51.09,1,0,Consumer,Economy
-ORD-1399,2024-01-19,North,Electronics,Laptops,824.19,208.29,5,0.1,Consumer,Same Day
-ORD-1400,2023-08-26,South,Accessories,Watches,353.87,64.67,10,0,Home Office,Economy
-ORD-1401,2024-01-30,South,Electronics,Headphones,3810.26,963.28,16,0,Consumer,Express
-ORD-1402,2024-02-04,West,Accessories,Sunglasses,203.64,24.71,8,0,Corporate,Express
-ORD-1403,2023-01-11,North,Accessories,Sunglasses,483.86,90.63,23,0.25,Consumer,Same Day
-ORD-1404,2023-09-17,South,Accessories,Sunglasses,406.62,122.72,12,0,Consumer,Express
-ORD-1405,2023-06-07,East,Clothing,Shirts,538.51,109.73,10,0.25,Home Office,Economy
-ORD-1406,2023-11-02,West,Furniture,Tables,1882.59,159.91,11,0.2,Consumer,Standard
-ORD-1407,2023-12-10,North,Furniture,Tables,3412.46,687.27,10,0.1,Corporate,Same Day
-ORD-1408,2024-05-23,South,Furniture,Bookcases,4976.29,292.02,23,0.15,Home Office,Same Day
-ORD-1409,2023-06-21,South,Electronics,Laptops,4405.73,-169.72,25,0.3,Home Office,Express
-ORD-1410,2024-04-22,South,Electronics,Headphones,5085.45,591.91,23,0.25,Corporate,Express
-ORD-1411,2024-07-31,West,Electronics,Phones,2448.89,652.83,7,0,Consumer,Economy
-ORD-1412,2023-11-26,North,Clothing,Pants,1525.49,258.1,19,0.3,Home Office,Same Day
-ORD-1413,2023-04-27,South,Clothing,Pants,1126.85,213.72,19,0,Corporate,Standard
-ORD-1414,2023-05-16,West,Furniture,Bookcases,219.23,10.65,2,0.3,Corporate,Standard
-ORD-1415,2024-11-03,North,Clothing,Shirts,2037.09,405.07,25,0,Home Office,Standard
-ORD-1416,2023-09-01,West,Furniture,Bookcases,4750.08,1013.55,24,0,Home Office,Same Day
-ORD-1417,2024-07-12,North,Clothing,Pants,1264.0,103.43,23,0.05,Consumer,Express
-ORD-1418,2024-02-16,West,Clothing,Dresses,440.8,148.25,10,0,Home Office,Same Day
-ORD-1419,2023-10-05,West,Accessories,Sunglasses,122.49,27.58,3,0.1,Home Office,Economy
-ORD-1420,2023-12-10,West,Accessories,Bags,776.31,14.57,13,0.25,Consumer,Standard
-ORD-1421,2024-08-14,West,Furniture,Bookcases,1359.69,293.94,8,0.15,Home Office,Same Day
-ORD-1422,2023-12-12,South,Accessories,Watches,251.83,57.69,5,0.1,Consumer,Express
-ORD-1423,2023-09-01,North,Electronics,Headphones,5029.96,1389.21,19,0,Corporate,Economy
-ORD-1424,2023-02-06,East,Electronics,Tablets,4517.74,1252.03,17,0.05,Home Office,Same Day
-ORD-1425,2023-08-11,West,Furniture,Sofas,1124.11,376.44,6,0,Home Office,Standard
-ORD-1426,2024-10-03,North,Electronics,Headphones,2650.62,128.94,13,0.3,Home Office,Standard
-ORD-1427,2023-11-25,North,Accessories,Belts,175.94,33.09,4,0.25,Corporate,Same Day
-ORD-1428,2023-11-23,West,Furniture,Desks,1459.29,41.5,8,0.15,Consumer,Standard
-ORD-1429,2024-05-02,South,Furniture,Chairs,2210.97,231.44,9,0,Corporate,Same Day
-ORD-1430,2024-12-23,South,Electronics,Headphones,4599.76,687.51,13,0,Consumer,Standard
-ORD-1431,2023-05-12,North,Clothing,Pants,372.03,105.98,5,0,Home Office,Standard
-ORD-1432,2023-12-28,West,Electronics,Phones,11266.39,2952.07,25,0,Corporate,Same Day
-ORD-1433,2023-02-26,South,Electronics,Tablets,2260.64,547.55,15,0.1,Consumer,Same Day
-ORD-1434,2023-11-07,East,Accessories,Belts,588.74,36.15,16,0.15,Consumer,Economy
-ORD-1435,2023-09-03,West,Clothing,Pants,1249.2,174.31,19,0,Consumer,Standard
-ORD-1436,2024-02-01,South,Furniture,Desks,1455.36,130.75,13,0.2,Home Office,Same Day
-ORD-1437,2024-08-22,North,Electronics,Laptops,1378.63,62.52,8,0.3,Corporate,Express
-ORD-1438,2023-07-13,North,Electronics,Headphones,1191.17,215.47,6,0.15,Home Office,Same Day
-ORD-1439,2023-10-16,South,Clothing,Dresses,1465.25,443.57,25,0.05,Home Office,Express
-ORD-1440,2024-01-31,North,Clothing,Shirts,809.05,172.12,16,0,Home Office,Economy
-ORD-1441,2023-05-24,East,Accessories,Jewelry,134.3,24.2,3,0,Consumer,Economy
-ORD-1442,2024-07-19,North,Clothing,Shoes,308.84,82.63,5,0.05,Corporate,Economy
-ORD-1443,2024-12-19,North,Accessories,Bags,870.03,208.42,21,0.05,Consumer,Standard
-ORD-1444,2024-04-06,North,Clothing,Shoes,913.07,117.44,17,0.15,Consumer,Express
-ORD-1445,2023-07-30,East,Electronics,Cameras,4366.31,-57.82,19,0.25,Corporate,Express
-ORD-1446,2024-07-21,West,Furniture,Desks,4820.44,984.87,24,0,Home Office,Same Day
-ORD-1447,2024-02-11,North,Accessories,Jewelry,141.93,35.03,6,0.2,Consumer,Standard
-ORD-1448,2024-02-07,West,Electronics,Laptops,2225.58,283.16,12,0.25,Home Office,Express
-ORD-1449,2023-04-28,West,Accessories,Belts,198.9,48.22,6,0,Consumer,Economy
-ORD-1450,2024-01-22,West,Furniture,Bookcases,2041.82,383.53,23,0.3,Consumer,Standard
-ORD-1451,2023-09-13,South,Clothing,Shirts,241.03,45.91,6,0.25,Home Office,Same Day
-ORD-1452,2023-08-11,West,Clothing,Shoes,808.73,142.48,13,0,Corporate,Economy
-ORD-1453,2023-11-13,West,Furniture,Bookcases,1660.25,243.93,6,0,Consumer,Standard
-ORD-1454,2023-08-27,North,Clothing,Pants,1019.54,241.25,17,0.2,Home Office,Same Day
-ORD-1455,2024-04-11,East,Furniture,Sofas,778.27,265.03,4,0,Home Office,Express
-ORD-1456,2023-12-26,West,Electronics,Cameras,2932.46,886.08,7,0,Home Office,Standard
-ORD-1457,2023-11-01,East,Furniture,Desks,5110.46,957.45,23,0,Consumer,Standard
-ORD-1458,2023-06-27,West,Electronics,Tablets,3792.59,152.46,13,0.3,Home Office,Standard
-ORD-1459,2023-04-29,West,Electronics,Phones,2088.44,213.81,11,0.25,Corporate,Standard
-ORD-1460,2024-04-16,East,Furniture,Chairs,2911.62,901.3,21,0,Consumer,Same Day
-ORD-1461,2023-11-14,East,Electronics,Tablets,3421.51,549.02,9,0,Consumer,Economy
-ORD-1462,2024-07-27,South,Furniture,Bookcases,2084.68,647.43,9,0,Home Office,Economy
-ORD-1463,2024-07-03,South,Clothing,Shoes,227.63,75.5,5,0,Home Office,Standard
-ORD-1464,2024-12-22,East,Accessories,Jewelry,427.92,87.72,9,0.05,Home Office,Same Day
-ORD-1465,2024-09-20,West,Furniture,Sofas,3055.27,-0.79,19,0.25,Home Office,Economy
-ORD-1466,2023-06-21,South,Furniture,Tables,4446.86,1123.31,18,0.05,Home Office,Express
-ORD-1467,2024-04-08,South,Electronics,Headphones,3237.22,689.01,18,0.1,Corporate,Same Day
-ORD-1468,2024-05-07,North,Electronics,Cameras,5245.98,1058.3,25,0,Consumer,Standard
-ORD-1469,2024-07-12,North,Electronics,Cameras,4570.93,1366.03,21,0,Corporate,Express
-ORD-1470,2024-04-15,West,Clothing,Shoes,45.06,6.86,1,0.3,Consumer,Express
-ORD-1471,2024-03-28,North,Accessories,Bags,502.26,67.87,16,0,Corporate,Standard
-ORD-1472,2024-05-20,West,Electronics,Phones,2668.37,692.85,10,0.05,Corporate,Standard
-ORD-1473,2023-07-28,South,Clothing,Jackets,1179.71,319.05,24,0.15,Corporate,Standard
-ORD-1474,2024-06-21,West,Electronics,Tablets,7007.66,964.11,20,0.1,Consumer,Same Day
-ORD-1475,2024-10-06,West,Electronics,Phones,6244.8,1499.46,15,0.05,Consumer,Standard
-ORD-1476,2024-10-17,South,Electronics,Phones,4224.22,979.54,14,0,Consumer,Same Day
-ORD-1477,2023-02-13,West,Electronics,Cameras,1616.8,256.7,10,0.25,Consumer,Standard
-ORD-1478,2023-08-10,East,Clothing,Pants,527.62,170.15,10,0,Home Office,Express
-ORD-1479,2024-05-29,West,Clothing,Dresses,287.96,62.05,4,0.05,Corporate,Express
-ORD-1480,2023-10-09,North,Furniture,Tables,5111.54,1620.04,17,0,Corporate,Standard
-ORD-1481,2023-07-22,East,Electronics,Phones,7497.01,2369.16,25,0,Home Office,Economy
-ORD-1482,2024-07-11,North,Furniture,Sofas,751.73,192.22,4,0.1,Consumer,Express
-ORD-1483,2024-02-08,East,Electronics,Phones,1891.83,171.95,11,0.05,Home Office,Express
-ORD-1484,2023-10-12,East,Electronics,Tablets,6465.21,1814.66,17,0.05,Consumer,Express
-ORD-1485,2023-11-24,East,Accessories,Bags,732.37,148.56,21,0.15,Home Office,Same Day
-ORD-1486,2023-09-24,South,Accessories,Bags,145.0,32.08,3,0,Consumer,Same Day
-ORD-1487,2024-06-18,North,Furniture,Sofas,5844.34,2000.59,22,0,Consumer,Economy
-ORD-1488,2023-07-22,East,Electronics,Laptops,3222.33,776.78,12,0.15,Corporate,Economy
-ORD-1489,2023-06-16,North,Clothing,Dresses,1597.85,531.83,25,0,Consumer,Same Day
-ORD-1490,2024-04-11,North,Electronics,Phones,2496.82,337.68,13,0,Consumer,Express
-ORD-1491,2024-06-18,South,Electronics,Phones,1109.73,69.23,5,0.25,Corporate,Same Day
-ORD-1492,2023-04-14,West,Clothing,Shirts,1514.68,229.57,23,0.1,Corporate,Economy
-ORD-1493,2023-03-01,North,Accessories,Jewelry,79.92,22.69,3,0,Consumer,Same Day
-ORD-1494,2023-03-18,South,Clothing,Shoes,721.16,8.26,15,0.25,Consumer,Economy
-ORD-1495,2023-11-23,West,Accessories,Sunglasses,861.49,260.79,13,0,Consumer,Same Day
-ORD-1496,2023-09-15,South,Furniture,Desks,2004.35,511.47,9,0,Home Office,Economy
-ORD-1497,2023-01-20,South,Furniture,Tables,155.66,45.9,1,0.1,Home Office,Same Day
-ORD-1498,2023-12-25,North,Clothing,Dresses,865.15,171.52,12,0.3,Home Office,Standard
-ORD-1499,2024-11-10,West,Clothing,Pants,964.34,259.1,11,0,Consumer,Same Day
-ORD-1500,2023-04-14,North,Clothing,Dresses,756.57,127.65,14,0,Corporate,Same Day
+ORD-1001,2023-12-07,East,Accessories,Belts,223.65,27.6,5,0,Consumer,Economy
+ORD-1002,2023-08-26,West,Electronics,Tablets,2865.38,611.22,11,0,Corporate,Same Day
+ORD-1003,2024-08-11,South,Clothing,Shirts,475.27,15.72,12,0.2,Corporate,Express
+ORD-1004,2024-02-14,East,Accessories,Sunglasses,217.62,45.17,9,0.1,Corporate,Economy
+ORD-1005,2024-03-07,West,Furniture,Tables,849.78,84.55,5,0.15,Consumer,Express
+ORD-1006,2023-01-20,North,Electronics,Tablets,1357.07,300.48,7,0,Corporate,Standard
+ORD-1007,2023-11-24,South,Electronics,Laptops,5018.14,371.22,17,0.25,Home Office,Standard
+ORD-1008,2023-06-01,West,Furniture,Desks,2864.02,404.89,24,0.3,Home Office,Same Day
+ORD-1009,2024-11-29,East,Electronics,Headphones,7386.06,2581.58,22,0,Home Office,Standard
+ORD-1010,2023-05-26,West,Electronics,Laptops,4895.06,961.48,17,0.3,Consumer,Same Day
+ORD-1011,2023-07-03,East,Clothing,Shirts,126.12,17.59,2,0.15,Corporate,Express
+ORD-1012,2023-07-08,West,Furniture,Desks,4083.26,357.56,21,0.05,Corporate,Same Day
+ORD-1013,2023-01-17,West,Furniture,Tables,1290.22,425.42,7,0,Consumer,Express
+ORD-1014,2024-04-08,West,Clothing,Jackets,1258.77,392.09,19,0.05,Home Office,Economy
+ORD-1015,2024-10-26,North,Electronics,Cameras,4887.23,123.17,21,0.15,Corporate,Standard
+ORD-1016,2023-05-24,East,Clothing,Pants,857.13,273.08,15,0,Consumer,Same Day
+ORD-1017,2024-04-13,North,Clothing,Shirts,48.77,5.65,1,0.25,Consumer,Same Day
+ORD-1018,2024-01-10,East,Electronics,Cameras,4235.42,1223.18,22,0.05,Home Office,Standard
+ORD-1019,2023-10-22,North,Clothing,Pants,972.85,79.9,11,0.1,Corporate,Express
+ORD-1020,2023-12-09,West,Clothing,Dresses,1289.56,89.74,20,0.25,Corporate,Economy
+ORD-1021,2024-12-25,South,Electronics,Tablets,6138.48,1897.77,18,0,Home Office,Express
+ORD-1022,2023-05-03,East,Electronics,Cameras,581.88,85.15,2,0.05,Consumer,Same Day
+ORD-1023,2024-09-29,East,Clothing,Pants,1315.27,300.21,19,0,Home Office,Standard
+ORD-1024,2024-08-03,North,Furniture,Tables,873.06,150.77,6,0.3,Home Office,Standard
+ORD-1025,2024-06-20,West,Accessories,Watches,798.1,187.12,17,0,Corporate,Same Day
+ORD-1026,2023-10-31,East,Clothing,Pants,1773.47,596.92,21,0,Corporate,Express
+ORD-1027,2024-10-31,East,Clothing,Shirts,1209.11,96.32,18,0.1,Consumer,Economy
+ORD-1028,2024-12-07,East,Electronics,Laptops,7266.18,1816.82,20,0.1,Corporate,Standard
+ORD-1029,2024-12-16,South,Electronics,Headphones,2991.87,872.48,7,0,Corporate,Economy
+ORD-1030,2024-09-25,North,Furniture,Desks,1428.16,297.58,7,0.2,Home Office,Same Day
+ORD-1031,2023-01-04,East,Electronics,Phones,2555.17,47.29,12,0.2,Corporate,Economy
+ORD-1032,2024-06-21,North,Accessories,Sunglasses,201.61,19.88,7,0.3,Consumer,Economy
+ORD-1033,2024-09-24,North,Accessories,Watches,727.79,64.24,22,0.1,Corporate,Same Day
+ORD-1034,2024-03-20,East,Electronics,Tablets,2226.42,415.1,9,0.25,Corporate,Same Day
+ORD-1035,2023-06-16,North,Furniture,Sofas,2423.17,163.36,14,0.3,Home Office,Same Day
+ORD-1036,2024-09-19,South,Clothing,Pants,231.74,67.55,3,0,Home Office,Same Day
+ORD-1037,2023-04-18,South,Accessories,Sunglasses,741.79,87.96,25,0.3,Home Office,Standard
+ORD-1038,2024-08-01,East,Accessories,Sunglasses,283.85,54.23,7,0,Home Office,Standard
+ORD-1039,2024-07-24,South,Electronics,Phones,4530.73,722.78,25,0.2,Corporate,Standard
+ORD-1040,2024-02-18,West,Furniture,Sofas,1770.67,244.92,14,0,Corporate,Standard
+ORD-1041,2023-08-25,South,Clothing,Shirts,800.52,232.06,14,0,Corporate,Express
+ORD-1042,2024-02-07,West,Accessories,Jewelry,435.5,68.03,12,0,Corporate,Economy
+ORD-1043,2024-12-03,West,Furniture,Tables,4822.55,698.8,19,0.1,Home Office,Standard
+ORD-1044,2023-12-23,South,Electronics,Phones,7446.41,335.58,24,0.15,Consumer,Express
+ORD-1045,2023-01-28,North,Furniture,Chairs,2278.75,360.59,15,0.2,Home Office,Same Day
+ORD-1046,2024-09-28,South,Accessories,Sunglasses,283.18,-5.37,9,0.25,Consumer,Express
+ORD-1047,2023-07-26,West,Electronics,Phones,599.87,50.29,3,0.25,Consumer,Express
+ORD-1048,2023-09-30,North,Electronics,Phones,2797.49,384.73,12,0.2,Consumer,Standard
+ORD-1049,2023-05-18,West,Electronics,Cameras,5827.74,24.48,22,0.3,Consumer,Express
+ORD-1050,2023-05-05,North,Accessories,Bags,502.63,85.37,16,0.3,Consumer,Same Day
+ORD-1051,2024-07-12,West,Accessories,Sunglasses,636.91,173.82,16,0,Home Office,Express
+ORD-1052,2024-09-08,North,Accessories,Jewelry,643.79,-19.91,21,0.3,Home Office,Express
+ORD-1053,2023-07-30,West,Accessories,Bags,894.58,284.14,22,0,Home Office,Express
+ORD-1054,2024-09-01,South,Clothing,Dresses,47.92,8.62,1,0.25,Corporate,Standard
+ORD-1055,2024-08-29,South,Accessories,Belts,30.39,2.6,1,0.25,Corporate,Economy
+ORD-1056,2024-10-09,South,Clothing,Shoes,546.41,-12.8,10,0.25,Corporate,Same Day
+ORD-1057,2023-05-07,East,Furniture,Tables,1363.2,245.19,7,0.15,Home Office,Express
+ORD-1058,2024-06-13,North,Clothing,Shoes,1623.51,248.15,25,0.1,Consumer,Economy
+ORD-1059,2024-07-09,North,Furniture,Sofas,1994.72,347.82,10,0.15,Corporate,Standard
+ORD-1060,2024-08-16,South,Electronics,Laptops,3495.12,57.65,15,0.2,Home Office,Same Day
+ORD-1061,2024-07-23,West,Accessories,Belts,816.86,156.19,24,0,Corporate,Economy
+ORD-1062,2024-04-23,North,Accessories,Bags,347.5,-5.71,14,0.25,Corporate,Economy
+ORD-1063,2024-09-25,South,Accessories,Sunglasses,33.28,5.81,1,0.25,Home Office,Economy
+ORD-1064,2024-11-23,South,Accessories,Sunglasses,259.79,60.22,4,0,Consumer,Express
+ORD-1065,2023-05-25,North,Furniture,Desks,2428.33,-108.56,17,0.3,Consumer,Express
+ORD-1066,2024-03-13,East,Furniture,Desks,3497.4,599.2,25,0,Corporate,Standard
+ORD-1067,2023-10-31,West,Furniture,Chairs,342.62,26.81,2,0.25,Corporate,Economy
+ORD-1068,2023-07-09,West,Furniture,Sofas,563.39,99.61,5,0.3,Consumer,Economy
+ORD-1069,2023-10-20,East,Accessories,Jewelry,227.54,36.42,6,0.1,Consumer,Economy
+ORD-1070,2023-05-09,East,Electronics,Cameras,3133.31,255.76,15,0.25,Consumer,Standard
+ORD-1071,2023-03-12,East,Accessories,Jewelry,160.86,48.65,5,0.05,Consumer,Express
+ORD-1072,2023-02-12,South,Clothing,Pants,414.24,135.64,10,0,Home Office,Same Day
+ORD-1073,2023-07-08,South,Furniture,Desks,1973.68,558.08,13,0,Consumer,Standard
+ORD-1074,2023-08-15,South,Furniture,Desks,1313.51,132.72,10,0.3,Corporate,Same Day
+ORD-1075,2023-06-29,North,Electronics,Headphones,3186.54,564.96,10,0,Consumer,Express
+ORD-1076,2023-11-13,North,Electronics,Phones,2807.79,796.27,8,0.1,Consumer,Same Day
+ORD-1077,2023-12-04,West,Electronics,Headphones,5369.83,1011.24,11,0.05,Consumer,Express
+ORD-1078,2024-11-19,West,Clothing,Pants,1503.53,110.88,18,0.15,Consumer,Standard
+ORD-1079,2023-12-12,North,Clothing,Pants,911.54,313.77,10,0,Consumer,Same Day
+ORD-1080,2024-02-16,West,Furniture,Bookcases,1355.48,270.42,8,0,Consumer,Express
+ORD-1081,2024-05-25,South,Electronics,Phones,2086.74,630.29,7,0,Consumer,Same Day
+ORD-1082,2024-03-14,West,Furniture,Bookcases,3161.93,904.13,17,0,Consumer,Same Day
+ORD-1083,2023-08-03,North,Clothing,Jackets,618.34,157.93,11,0,Corporate,Same Day
+ORD-1084,2023-03-15,North,Accessories,Sunglasses,361.67,58.43,13,0,Consumer,Same Day
+ORD-1085,2024-09-11,West,Furniture,Bookcases,3442.68,856.19,20,0.1,Consumer,Same Day
+ORD-1086,2023-06-15,South,Electronics,Tablets,4805.32,669.2,19,0.05,Corporate,Express
+ORD-1087,2023-12-10,East,Electronics,Phones,5537.95,1203.26,14,0.15,Consumer,Standard
+ORD-1088,2024-06-14,West,Clothing,Jackets,1728.68,423.6,22,0,Consumer,Standard
+ORD-1089,2023-10-04,West,Clothing,Dresses,143.22,34.31,2,0.05,Home Office,Economy
+ORD-1090,2023-09-09,North,Furniture,Chairs,1246.65,171.17,5,0,Home Office,Same Day
+ORD-1091,2024-08-24,West,Electronics,Laptops,4526.15,737.09,14,0.05,Corporate,Same Day
+ORD-1092,2024-03-20,East,Electronics,Headphones,4184.23,1230.03,13,0,Home Office,Economy
+ORD-1093,2023-12-29,South,Clothing,Pants,2080.14,611.02,21,0,Corporate,Same Day
+ORD-1094,2024-08-18,East,Electronics,Cameras,1011.91,286.91,4,0.05,Corporate,Express
+ORD-1095,2024-09-06,West,Furniture,Chairs,1846.59,290.14,10,0.1,Corporate,Economy
+ORD-1096,2023-08-09,East,Electronics,Laptops,802.89,120.87,3,0,Corporate,Standard
+ORD-1097,2024-02-08,East,Clothing,Shirts,300.06,86.67,7,0.1,Corporate,Economy
+ORD-1098,2023-11-02,East,Accessories,Sunglasses,586.19,158.94,15,0.1,Home Office,Standard
+ORD-1099,2023-04-12,East,Clothing,Shoes,235.5,12.41,5,0.3,Consumer,Same Day
+ORD-1100,2024-04-04,South,Electronics,Tablets,4341.86,1020.29,24,0.2,Consumer,Same Day
+ORD-1101,2024-04-05,South,Clothing,Shirts,213.2,62.26,4,0.1,Home Office,Economy
+ORD-1102,2023-06-16,South,Electronics,Cameras,3410.32,188.13,15,0.1,Home Office,Same Day
+ORD-1103,2024-09-26,North,Furniture,Tables,3891.29,1049.1,22,0.15,Home Office,Economy
+ORD-1104,2024-08-07,South,Electronics,Tablets,6069.53,499.23,25,0.05,Corporate,Express
+ORD-1105,2024-03-14,West,Furniture,Sofas,369.62,67.33,2,0.05,Consumer,Express
+ORD-1106,2023-08-13,West,Accessories,Watches,58.47,1.19,2,0.25,Home Office,Same Day
+ORD-1107,2023-05-02,West,Clothing,Shirts,761.41,76.39,12,0,Consumer,Express
+ORD-1108,2023-05-11,South,Furniture,Bookcases,5497.59,529.92,24,0.1,Corporate,Standard
+ORD-1109,2023-12-17,East,Accessories,Bags,568.8,155.31,10,0.15,Corporate,Same Day
+ORD-1110,2023-03-12,East,Electronics,Tablets,6119.11,1086.49,25,0,Corporate,Express
+ORD-1111,2024-03-12,West,Accessories,Bags,967.38,219.44,24,0.1,Home Office,Express
+ORD-1112,2024-01-26,West,Furniture,Desks,2816.07,666.71,23,0.15,Home Office,Economy
+ORD-1113,2024-12-16,South,Electronics,Laptops,6856.47,1320.86,24,0.1,Consumer,Same Day
+ORD-1114,2024-01-07,East,Clothing,Shoes,1439.26,284.72,24,0.1,Home Office,Same Day
+ORD-1115,2023-03-07,South,Furniture,Bookcases,1341.22,120.45,9,0.15,Home Office,Express
+ORD-1116,2023-11-29,South,Furniture,Bookcases,3726.45,1095.72,20,0.1,Corporate,Economy
+ORD-1117,2024-01-07,South,Furniture,Chairs,3557.08,825.92,20,0,Home Office,Economy
+ORD-1118,2023-05-04,South,Accessories,Jewelry,291.18,78.8,8,0,Corporate,Express
+ORD-1119,2024-07-23,West,Accessories,Sunglasses,210.41,43.99,6,0.2,Home Office,Express
+ORD-1120,2023-04-12,South,Accessories,Watches,33.05,6.36,1,0.05,Home Office,Express
+ORD-1121,2024-09-23,South,Accessories,Bags,333.0,67.9,10,0.1,Corporate,Same Day
+ORD-1122,2024-10-31,East,Clothing,Pants,884.34,231.96,14,0,Corporate,Economy
+ORD-1123,2024-07-10,West,Electronics,Cameras,4750.19,800.64,18,0,Home Office,Standard
+ORD-1124,2023-02-19,North,Accessories,Watches,488.01,170.36,16,0,Corporate,Same Day
+ORD-1125,2023-06-13,North,Furniture,Chairs,2916.77,191.03,22,0.3,Corporate,Standard
+ORD-1126,2023-03-28,West,Clothing,Shirts,275.94,36.7,7,0.15,Consumer,Economy
+ORD-1127,2023-01-28,South,Accessories,Belts,751.63,134.33,24,0,Consumer,Express
+ORD-1128,2023-02-15,East,Electronics,Phones,5875.6,632.95,25,0,Home Office,Standard
+ORD-1129,2023-03-17,South,Clothing,Shoes,972.16,310.12,18,0.05,Corporate,Express
+ORD-1130,2024-04-25,North,Furniture,Desks,1978.26,153.11,14,0.3,Home Office,Standard
+ORD-1131,2024-04-17,South,Accessories,Bags,172.53,26.63,7,0.2,Consumer,Express
+ORD-1132,2023-11-15,West,Electronics,Laptops,6684.14,2066.65,17,0,Corporate,Standard
+ORD-1133,2024-11-19,South,Furniture,Tables,2940.87,1006.43,13,0,Corporate,Economy
+ORD-1134,2023-05-13,East,Furniture,Tables,2867.28,283.65,18,0.15,Corporate,Economy
+ORD-1135,2023-03-13,East,Accessories,Bags,428.72,15.74,14,0.25,Home Office,Express
+ORD-1136,2024-12-16,North,Furniture,Desks,5433.19,1209.87,19,0.2,Home Office,Express
+ORD-1137,2023-01-31,West,Accessories,Watches,81.36,4.42,3,0.3,Home Office,Same Day
+ORD-1138,2024-05-10,West,Accessories,Bags,788.69,246.49,18,0,Corporate,Economy
+ORD-1139,2023-07-22,East,Accessories,Sunglasses,701.38,148.03,24,0.2,Consumer,Economy
+ORD-1140,2023-03-09,West,Accessories,Sunglasses,793.36,68.25,20,0.1,Corporate,Economy
+ORD-1141,2024-02-10,South,Furniture,Desks,1116.13,330.92,6,0,Corporate,Economy
+ORD-1142,2024-07-30,North,Clothing,Shirts,1510.92,178.98,24,0.15,Home Office,Standard
+ORD-1143,2023-12-14,West,Electronics,Cameras,2717.17,589.44,5,0,Consumer,Same Day
+ORD-1144,2023-07-06,South,Accessories,Belts,24.82,2.45,1,0.25,Home Office,Economy
+ORD-1145,2024-09-20,North,Furniture,Desks,3934.12,1111.04,17,0,Home Office,Standard
+ORD-1146,2024-05-26,West,Furniture,Desks,1363.47,163.85,9,0.2,Consumer,Standard
+ORD-1147,2024-01-06,East,Clothing,Pants,51.43,17.74,1,0,Home Office,Express
+ORD-1148,2023-04-25,North,Clothing,Jackets,251.79,51.05,4,0.05,Corporate,Standard
+ORD-1149,2024-10-26,North,Electronics,Tablets,1529.94,373.61,7,0.2,Corporate,Same Day
+ORD-1150,2024-03-24,North,Accessories,Bags,431.35,67.24,12,0.05,Corporate,Economy
+ORD-1151,2024-04-16,West,Clothing,Pants,559.36,52.55,12,0.15,Corporate,Standard
+ORD-1152,2023-06-30,South,Accessories,Watches,32.41,5.79,1,0,Home Office,Express
+ORD-1153,2023-12-13,West,Clothing,Shirts,850.37,88.0,10,0,Home Office,Economy
+ORD-1154,2024-12-25,East,Clothing,Shoes,237.09,9.65,3,0.3,Home Office,Express
+ORD-1155,2023-09-14,North,Accessories,Belts,551.09,47.96,14,0.15,Home Office,Express
+ORD-1156,2024-12-06,East,Electronics,Cameras,2275.89,759.81,6,0,Corporate,Same Day
+ORD-1157,2024-07-30,East,Furniture,Bookcases,2100.16,568.56,16,0,Home Office,Standard
+ORD-1158,2024-08-17,East,Clothing,Jackets,969.19,58.02,18,0.3,Home Office,Express
+ORD-1159,2023-06-24,East,Furniture,Bookcases,2211.7,-86.56,15,0.3,Home Office,Same Day
+ORD-1160,2023-06-26,East,Accessories,Sunglasses,271.17,80.67,8,0,Home Office,Standard
+ORD-1161,2024-06-10,North,Accessories,Jewelry,580.94,144.94,23,0.15,Home Office,Standard
+ORD-1162,2023-12-11,North,Furniture,Desks,1011.68,179.55,3,0,Home Office,Standard
+ORD-1163,2023-02-01,West,Clothing,Dresses,982.88,185.3,19,0,Corporate,Economy
+ORD-1164,2023-06-13,East,Furniture,Bookcases,915.66,171.71,8,0.3,Consumer,Same Day
+ORD-1165,2023-07-25,South,Electronics,Laptops,853.1,154.07,5,0.25,Home Office,Standard
+ORD-1166,2024-08-18,East,Accessories,Watches,70.44,15.75,3,0.25,Home Office,Economy
+ORD-1167,2023-08-04,East,Furniture,Sofas,1643.35,370.66,8,0,Corporate,Same Day
+ORD-1168,2023-09-06,East,Furniture,Bookcases,4926.94,1517.02,25,0,Corporate,Standard
+ORD-1169,2024-01-01,South,Furniture,Sofas,2732.79,173.99,18,0.25,Corporate,Economy
+ORD-1170,2024-06-26,West,Accessories,Belts,782.52,145.58,16,0,Home Office,Express
+ORD-1171,2024-03-02,West,Furniture,Sofas,1385.58,176.74,8,0.15,Consumer,Economy
+ORD-1172,2024-03-30,West,Accessories,Belts,672.17,67.25,20,0.05,Corporate,Economy
+ORD-1173,2023-02-10,West,Accessories,Watches,230.57,67.77,9,0,Home Office,Economy
+ORD-1174,2023-06-28,South,Clothing,Jackets,1045.04,294.52,18,0.1,Home Office,Standard
+ORD-1175,2024-11-20,East,Clothing,Shoes,986.83,184.25,16,0.3,Corporate,Same Day
+ORD-1176,2024-07-31,North,Clothing,Pants,818.65,-8.62,14,0.25,Consumer,Standard
+ORD-1177,2023-01-24,East,Electronics,Laptops,3433.01,17.45,24,0.3,Home Office,Economy
+ORD-1178,2024-01-30,West,Furniture,Tables,2192.09,336.01,13,0,Corporate,Same Day
+ORD-1179,2024-06-26,North,Clothing,Shirts,1297.94,186.3,21,0,Corporate,Same Day
+ORD-1180,2024-03-16,East,Accessories,Bags,108.24,9.86,3,0.05,Corporate,Same Day
+ORD-1181,2024-12-20,West,Furniture,Desks,6307.57,1640.77,21,0,Consumer,Economy
+ORD-1182,2023-04-16,East,Clothing,Jackets,234.77,14.59,4,0.1,Corporate,Same Day
+ORD-1183,2024-03-12,East,Accessories,Belts,460.18,64.92,25,0.3,Corporate,Economy
+ORD-1184,2024-11-15,West,Accessories,Jewelry,1112.6,101.21,18,0.05,Corporate,Economy
+ORD-1185,2024-01-11,East,Electronics,Tablets,3174.34,415.08,13,0.15,Home Office,Standard
+ORD-1186,2024-09-16,East,Furniture,Desks,3912.17,780.55,25,0.15,Corporate,Express
+ORD-1187,2024-02-03,South,Clothing,Pants,384.95,85.14,8,0.05,Corporate,Same Day
+ORD-1188,2023-05-22,South,Electronics,Tablets,4062.15,283.46,21,0.1,Corporate,Standard
+ORD-1189,2023-01-28,East,Clothing,Shirts,1042.9,102.95,24,0.25,Consumer,Economy
+ORD-1190,2024-04-15,South,Furniture,Tables,2351.32,162.49,18,0.25,Corporate,Economy
+ORD-1191,2023-10-31,North,Electronics,Phones,1051.26,111.16,4,0.2,Corporate,Economy
+ORD-1192,2023-05-26,East,Clothing,Shirts,271.17,77.6,4,0.05,Consumer,Express
+ORD-1193,2024-03-25,South,Electronics,Laptops,1299.52,147.38,5,0.05,Consumer,Express
+ORD-1194,2024-02-22,East,Furniture,Chairs,2798.82,386.49,22,0.1,Consumer,Economy
+ORD-1195,2024-03-14,North,Furniture,Bookcases,851.03,156.72,4,0.15,Home Office,Economy
+ORD-1196,2023-03-06,North,Clothing,Jackets,1364.56,353.5,18,0,Corporate,Express
+ORD-1197,2024-10-21,East,Clothing,Pants,1323.32,436.75,19,0,Home Office,Same Day
+ORD-1198,2024-01-27,North,Furniture,Desks,4311.0,481.35,24,0.1,Consumer,Express
+ORD-1199,2024-08-10,South,Accessories,Jewelry,708.56,156.52,20,0,Home Office,Standard
+ORD-1200,2023-02-18,West,Clothing,Shirts,183.45,29.23,4,0.15,Corporate,Same Day
+ORD-1201,2024-03-11,East,Accessories,Belts,140.36,27.57,5,0.3,Home Office,Same Day
+ORD-1202,2024-10-04,West,Accessories,Sunglasses,842.16,78.24,24,0.1,Corporate,Standard
+ORD-1203,2023-01-25,North,Electronics,Tablets,1613.76,427.84,7,0,Home Office,Economy
+ORD-1204,2023-04-14,South,Furniture,Desks,676.83,104.7,5,0.15,Consumer,Express
+ORD-1205,2023-09-21,East,Furniture,Chairs,2438.9,618.43,12,0,Corporate,Standard
+ORD-1206,2023-10-01,South,Furniture,Sofas,548.57,116.18,2,0.05,Consumer,Same Day
+ORD-1207,2023-08-31,West,Accessories,Watches,39.33,4.72,1,0,Home Office,Same Day
+ORD-1208,2024-03-23,North,Accessories,Sunglasses,178.94,24.68,5,0,Consumer,Standard
+ORD-1209,2024-10-30,East,Accessories,Belts,494.46,89.79,16,0.2,Home Office,Economy
+ORD-1210,2023-12-14,West,Accessories,Jewelry,410.15,37.84,9,0.1,Corporate,Express
+ORD-1211,2023-05-06,East,Accessories,Sunglasses,493.99,72.07,13,0,Consumer,Standard
+ORD-1212,2024-09-09,South,Clothing,Shirts,422.96,5.83,7,0.25,Consumer,Express
+ORD-1213,2023-10-20,North,Accessories,Sunglasses,844.8,134.77,22,0.05,Home Office,Express
+ORD-1214,2024-03-17,North,Furniture,Desks,4142.2,532.52,25,0.05,Consumer,Same Day
+ORD-1215,2023-11-20,North,Electronics,Headphones,3934.74,905.95,16,0.2,Home Office,Economy
+ORD-1216,2024-04-23,West,Furniture,Bookcases,270.72,65.72,2,0.05,Corporate,Same Day
+ORD-1217,2023-12-17,South,Furniture,Tables,2955.4,343.09,13,0.1,Corporate,Same Day
+ORD-1218,2023-06-05,North,Electronics,Phones,5906.43,1590.9,22,0,Consumer,Standard
+ORD-1219,2023-02-04,South,Electronics,Tablets,2756.91,407.68,19,0.15,Corporate,Same Day
+ORD-1220,2023-06-04,South,Clothing,Pants,1127.69,259.62,22,0.1,Consumer,Same Day
+ORD-1221,2024-03-23,West,Electronics,Phones,814.33,221.6,3,0.1,Home Office,Same Day
+ORD-1222,2024-04-18,East,Furniture,Desks,1569.47,435.15,11,0.1,Consumer,Same Day
+ORD-1223,2024-12-08,West,Clothing,Pants,465.64,145.51,5,0,Home Office,Express
+ORD-1224,2024-01-27,West,Accessories,Belts,357.61,89.62,14,0.1,Home Office,Express
+ORD-1225,2024-11-01,West,Clothing,Shoes,842.12,252.39,11,0.05,Home Office,Standard
+ORD-1226,2023-10-22,North,Clothing,Shirts,1974.54,37.74,24,0.2,Corporate,Standard
+ORD-1227,2023-05-08,North,Accessories,Bags,568.8,122.52,19,0,Home Office,Standard
+ORD-1228,2024-01-16,North,Clothing,Jackets,788.23,120.99,13,0.1,Corporate,Express
+ORD-1229,2024-09-20,East,Furniture,Sofas,2241.54,626.2,9,0,Consumer,Standard
+ORD-1230,2023-05-02,West,Electronics,Headphones,7398.26,498.55,21,0.15,Corporate,Same Day
+ORD-1231,2023-11-01,North,Furniture,Tables,2297.5,332.41,12,0.25,Consumer,Same Day
+ORD-1232,2023-08-27,South,Furniture,Chairs,3259.68,590.62,21,0.3,Corporate,Standard
+ORD-1233,2023-07-25,West,Accessories,Jewelry,130.36,21.6,3,0,Consumer,Same Day
+ORD-1234,2024-08-05,North,Clothing,Jackets,983.65,176.15,22,0.25,Consumer,Standard
+ORD-1235,2023-02-19,North,Furniture,Bookcases,1107.07,68.69,10,0.15,Consumer,Express
+ORD-1236,2023-02-28,East,Electronics,Phones,1035.66,223.18,5,0.05,Corporate,Economy
+ORD-1237,2024-09-20,East,Clothing,Jackets,991.63,220.55,17,0,Corporate,Same Day
+ORD-1238,2023-12-22,South,Furniture,Desks,1232.97,81.36,6,0.3,Home Office,Economy
+ORD-1239,2023-09-04,South,Furniture,Sofas,5051.42,888.15,21,0.1,Home Office,Economy
+ORD-1240,2023-11-15,North,Furniture,Bookcases,1967.65,311.07,6,0,Home Office,Standard
+ORD-1241,2023-07-28,West,Accessories,Watches,107.47,21.81,3,0,Consumer,Same Day
+ORD-1242,2024-07-27,West,Clothing,Jackets,465.93,85.26,13,0.2,Corporate,Same Day
+ORD-1243,2023-02-20,East,Furniture,Desks,2676.24,598.6,21,0.25,Home Office,Express
+ORD-1244,2024-02-16,South,Accessories,Sunglasses,171.9,59.95,5,0,Home Office,Standard
+ORD-1245,2023-09-24,East,Clothing,Pants,891.99,95.1,16,0.1,Consumer,Express
+ORD-1246,2023-08-16,East,Furniture,Sofas,3632.32,1233.83,21,0,Corporate,Economy
+ORD-1247,2023-06-28,West,Clothing,Pants,1027.72,256.01,14,0,Consumer,Standard
+ORD-1248,2023-12-20,South,Furniture,Desks,5220.73,811.84,18,0,Home Office,Economy
+ORD-1249,2024-05-02,West,Clothing,Shoes,57.9,14.89,1,0.15,Corporate,Express
+ORD-1250,2024-12-21,West,Furniture,Sofas,4762.39,676.42,23,0.05,Corporate,Same Day
+ORD-1251,2023-06-26,West,Accessories,Sunglasses,878.16,259.29,18,0,Consumer,Standard
+ORD-1252,2023-03-31,East,Clothing,Dresses,1107.59,186.98,16,0,Home Office,Economy
+ORD-1253,2024-04-24,South,Accessories,Jewelry,155.55,21.29,7,0.25,Home Office,Standard
+ORD-1254,2024-06-06,East,Electronics,Tablets,3315.47,984.36,11,0,Home Office,Economy
+ORD-1255,2024-11-27,West,Clothing,Shirts,1337.45,-11.9,25,0.3,Home Office,Standard
+ORD-1256,2024-11-17,North,Accessories,Jewelry,341.72,60.59,8,0.15,Consumer,Economy
+ORD-1257,2023-05-16,West,Furniture,Tables,1003.33,0.68,7,0.25,Consumer,Express
+ORD-1258,2024-09-08,West,Clothing,Pants,667.06,113.2,9,0.05,Home Office,Same Day
+ORD-1259,2024-03-04,West,Clothing,Dresses,772.12,184.15,12,0,Consumer,Same Day
+ORD-1260,2023-11-28,South,Accessories,Sunglasses,222.71,-1.02,6,0.25,Home Office,Same Day
+ORD-1261,2024-02-02,East,Clothing,Shirts,728.48,151.41,16,0,Consumer,Same Day
+ORD-1262,2024-01-13,South,Clothing,Shirts,780.72,91.25,24,0.25,Home Office,Same Day
+ORD-1263,2024-02-08,South,Clothing,Pants,433.79,128.8,10,0.1,Home Office,Economy
+ORD-1264,2024-02-15,South,Clothing,Pants,431.7,1.67,17,0.3,Home Office,Same Day
+ORD-1265,2024-04-25,North,Electronics,Phones,1231.97,-29.41,6,0.3,Corporate,Express
+ORD-1266,2024-03-21,East,Electronics,Headphones,3191.6,204.38,13,0.3,Home Office,Express
+ORD-1267,2024-12-22,East,Furniture,Sofas,4410.17,263.74,19,0.2,Corporate,Economy
+ORD-1268,2024-12-04,East,Accessories,Sunglasses,746.91,131.97,19,0.2,Home Office,Standard
+ORD-1269,2024-08-20,South,Clothing,Pants,255.5,7.52,6,0.25,Home Office,Standard
+ORD-1270,2024-09-16,East,Accessories,Belts,380.27,68.08,12,0.2,Consumer,Standard
+ORD-1271,2023-07-15,South,Furniture,Bookcases,3267.35,727.63,19,0,Corporate,Express
+ORD-1272,2023-10-24,East,Accessories,Sunglasses,573.03,110.79,21,0.25,Consumer,Standard
+ORD-1273,2023-04-14,North,Electronics,Cameras,3720.7,1035.99,19,0.1,Corporate,Express
+ORD-1274,2024-02-26,South,Accessories,Bags,126.9,19.73,6,0.25,Corporate,Same Day
+ORD-1275,2023-04-29,East,Clothing,Shoes,680.78,-25.47,14,0.3,Home Office,Economy
+ORD-1276,2023-12-29,West,Electronics,Laptops,6806.91,2339.49,11,0,Consumer,Express
+ORD-1277,2023-09-08,North,Electronics,Headphones,5894.34,432.92,21,0.2,Corporate,Express
+ORD-1278,2023-06-27,East,Electronics,Headphones,6577.42,1277.16,19,0.05,Corporate,Standard
+ORD-1279,2023-10-14,South,Electronics,Cameras,227.18,47.06,1,0.25,Corporate,Same Day
+ORD-1280,2024-10-14,North,Clothing,Shirts,168.44,13.57,2,0.05,Home Office,Same Day
+ORD-1281,2023-07-18,West,Accessories,Bags,181.58,33.57,5,0,Corporate,Economy
+ORD-1282,2024-01-12,East,Electronics,Laptops,1317.15,225.09,8,0.2,Home Office,Economy
+ORD-1283,2024-01-25,North,Clothing,Jackets,356.75,114.2,7,0,Consumer,Economy
+ORD-1284,2024-08-05,East,Accessories,Bags,180.08,54.66,6,0,Consumer,Same Day
+ORD-1285,2023-08-06,East,Clothing,Dresses,1630.23,253.48,23,0,Corporate,Economy
+ORD-1286,2023-04-05,South,Clothing,Shoes,1215.3,161.59,21,0,Consumer,Same Day
+ORD-1287,2023-12-29,West,Furniture,Chairs,2210.36,559.72,10,0.1,Consumer,Express
+ORD-1288,2024-09-06,West,Furniture,Chairs,3349.14,296.79,17,0.2,Home Office,Standard
+ORD-1289,2023-01-18,West,Accessories,Bags,739.68,96.95,23,0.05,Home Office,Standard
+ORD-1290,2024-08-29,East,Furniture,Chairs,1941.78,378.78,14,0,Corporate,Economy
+ORD-1291,2023-04-14,East,Furniture,Tables,1164.42,289.25,6,0,Corporate,Same Day
+ORD-1292,2023-08-04,West,Electronics,Headphones,4318.1,562.76,13,0,Consumer,Same Day
+ORD-1293,2023-09-11,East,Furniture,Tables,4590.34,-79.02,24,0.25,Home Office,Express
+ORD-1294,2024-07-18,North,Electronics,Laptops,1699.77,415.42,6,0,Corporate,Standard
+ORD-1295,2024-10-08,South,Clothing,Pants,213.2,11.52,4,0.3,Consumer,Express
+ORD-1296,2023-10-01,East,Electronics,Laptops,676.97,35.4,2,0.1,Consumer,Economy
+ORD-1297,2024-09-14,North,Electronics,Laptops,5297.37,1172.78,19,0.15,Consumer,Express
+ORD-1298,2023-09-18,South,Electronics,Cameras,3398.9,276.18,17,0.2,Home Office,Express
+ORD-1299,2023-06-27,West,Accessories,Watches,559.59,89.46,21,0.3,Home Office,Express
+ORD-1300,2024-03-13,West,Accessories,Bags,557.1,137.09,16,0.15,Corporate,Same Day
+ORD-1301,2023-06-02,East,Accessories,Belts,688.05,182.99,17,0.15,Home Office,Standard
+ORD-1302,2024-11-17,East,Accessories,Jewelry,662.22,88.12,13,0.05,Consumer,Economy
+ORD-1303,2024-01-25,East,Clothing,Pants,1612.13,458.52,25,0,Home Office,Same Day
+ORD-1304,2024-08-09,West,Furniture,Tables,1222.78,127.31,7,0.2,Consumer,Economy
+ORD-1305,2023-06-27,East,Clothing,Dresses,1255.02,155.35,14,0,Corporate,Same Day
+ORD-1306,2024-02-20,North,Electronics,Laptops,1607.2,304.82,8,0,Corporate,Economy
+ORD-1307,2024-01-01,East,Clothing,Dresses,927.48,259.39,20,0.05,Home Office,Express
+ORD-1308,2024-12-01,South,Accessories,Belts,786.48,77.78,15,0.1,Corporate,Same Day
+ORD-1309,2023-05-26,North,Electronics,Laptops,4086.6,989.03,19,0.2,Consumer,Same Day
+ORD-1310,2024-12-25,East,Clothing,Pants,868.37,191.39,10,0.2,Consumer,Economy
+ORD-1311,2024-10-18,West,Furniture,Bookcases,636.85,92.87,4,0.3,Home Office,Economy
+ORD-1312,2023-02-28,West,Accessories,Watches,204.22,1.57,9,0.25,Home Office,Express
+ORD-1313,2023-09-12,South,Accessories,Jewelry,772.07,176.15,18,0.05,Home Office,Same Day
+ORD-1314,2024-03-20,South,Electronics,Cameras,1349.76,304.55,6,0,Home Office,Same Day
+ORD-1315,2024-10-20,South,Clothing,Pants,1191.07,415.71,15,0,Corporate,Standard
+ORD-1316,2024-03-31,South,Electronics,Phones,3821.95,286.63,18,0.1,Corporate,Express
+ORD-1317,2023-12-26,North,Clothing,Shoes,1409.13,186.73,18,0.25,Home Office,Economy
+ORD-1318,2023-08-08,North,Furniture,Chairs,264.59,80.45,1,0,Consumer,Economy
+ORD-1319,2024-06-30,East,Furniture,Bookcases,2549.63,193.23,21,0.3,Corporate,Same Day
+ORD-1320,2024-12-06,West,Electronics,Tablets,9467.08,3309.88,17,0,Corporate,Economy
+ORD-1321,2023-10-14,East,Clothing,Jackets,784.97,60.91,12,0.1,Corporate,Standard
+ORD-1322,2023-10-10,East,Electronics,Laptops,7393.36,1690.7,25,0.2,Home Office,Express
+ORD-1323,2024-10-15,South,Electronics,Tablets,705.41,121.26,3,0,Consumer,Standard
+ORD-1324,2023-06-29,East,Clothing,Shirts,275.42,67.6,4,0.15,Corporate,Same Day
+ORD-1325,2024-08-23,North,Accessories,Bags,469.33,144.0,12,0,Corporate,Same Day
+ORD-1326,2023-02-08,North,Clothing,Pants,468.11,94.2,11,0,Home Office,Standard
+ORD-1327,2023-05-24,North,Electronics,Phones,2069.93,337.93,9,0,Home Office,Same Day
+ORD-1328,2023-02-09,West,Furniture,Tables,2812.85,206.91,21,0.1,Consumer,Express
+ORD-1329,2023-10-30,North,Electronics,Laptops,2373.22,251.27,10,0,Home Office,Economy
+ORD-1330,2023-09-24,South,Furniture,Tables,2507.87,534.96,17,0.2,Home Office,Standard
+ORD-1331,2023-02-15,South,Furniture,Chairs,320.73,0.21,3,0.25,Corporate,Same Day
+ORD-1332,2024-04-14,North,Clothing,Pants,1291.22,129.85,20,0,Home Office,Standard
+ORD-1333,2024-12-23,East,Accessories,Watches,138.4,2.33,3,0.25,Home Office,Express
+ORD-1334,2024-09-07,South,Electronics,Cameras,1375.86,112.49,8,0.25,Corporate,Same Day
+ORD-1335,2024-09-13,South,Electronics,Headphones,6193.18,1505.19,22,0.05,Corporate,Economy
+ORD-1336,2023-10-31,North,Clothing,Shoes,1808.24,589.43,22,0,Home Office,Express
+ORD-1337,2023-10-08,East,Accessories,Belts,910.79,155.16,19,0,Corporate,Same Day
+ORD-1338,2024-07-02,North,Furniture,Bookcases,3566.02,1151.58,22,0,Consumer,Same Day
+ORD-1339,2023-12-05,North,Accessories,Belts,800.62,238.55,13,0,Corporate,Standard
+ORD-1340,2023-06-21,East,Electronics,Laptops,7231.63,1951.26,19,0,Home Office,Express
+ORD-1341,2023-11-16,East,Clothing,Pants,212.73,23.69,3,0.05,Consumer,Express
+ORD-1342,2023-02-03,South,Electronics,Laptops,137.64,6.64,1,0.3,Corporate,Express
+ORD-1343,2024-03-04,East,Electronics,Headphones,8546.61,1548.2,25,0,Corporate,Express
+ORD-1344,2023-02-15,South,Clothing,Shirts,1076.23,198.32,20,0,Consumer,Express
+ORD-1345,2024-01-03,South,Accessories,Sunglasses,32.85,2.69,1,0.1,Corporate,Express
+ORD-1346,2024-12-15,North,Clothing,Dresses,957.75,9.45,9,0.2,Corporate,Express
+ORD-1347,2024-02-10,North,Furniture,Bookcases,4243.81,440.79,23,0,Consumer,Standard
+ORD-1348,2024-11-23,East,Accessories,Watches,918.4,183.23,20,0.1,Home Office,Same Day
+ORD-1349,2024-12-04,South,Furniture,Bookcases,4551.82,-5.17,24,0.3,Corporate,Economy
+ORD-1350,2023-07-03,South,Accessories,Jewelry,502.97,118.12,16,0.1,Consumer,Express
+ORD-1351,2023-03-20,West,Furniture,Desks,2902.53,901.81,23,0.05,Consumer,Standard
+ORD-1352,2023-10-30,East,Electronics,Tablets,7849.26,684.22,25,0.2,Corporate,Standard
+ORD-1353,2023-07-27,North,Clothing,Dresses,1477.54,328.87,25,0.25,Home Office,Same Day
+ORD-1354,2023-12-15,East,Furniture,Chairs,1682.5,320.62,6,0.15,Consumer,Economy
+ORD-1355,2023-12-29,South,Electronics,Phones,3445.58,1045.14,8,0.05,Home Office,Standard
+ORD-1356,2023-04-30,North,Accessories,Watches,250.46,46.39,9,0,Corporate,Same Day
+ORD-1357,2024-03-16,East,Clothing,Jackets,1252.13,170.71,25,0.3,Home Office,Economy
+ORD-1358,2024-08-07,West,Furniture,Sofas,2903.72,586.47,22,0.05,Consumer,Economy
+ORD-1359,2024-02-03,East,Accessories,Jewelry,586.45,190.13,19,0,Consumer,Express
+ORD-1360,2024-03-17,West,Accessories,Sunglasses,281.18,26.86,7,0.15,Corporate,Same Day
+ORD-1361,2024-05-24,West,Electronics,Headphones,939.69,181.9,4,0.1,Consumer,Economy
+ORD-1362,2024-02-05,South,Clothing,Pants,997.35,115.65,18,0.05,Home Office,Economy
+ORD-1363,2023-11-28,East,Electronics,Laptops,6040.6,-132.12,18,0.3,Home Office,Economy
+ORD-1364,2024-02-27,South,Clothing,Jackets,703.98,70.66,15,0.15,Consumer,Economy
+ORD-1365,2023-10-11,West,Furniture,Bookcases,2739.04,798.94,12,0,Corporate,Standard
+ORD-1366,2024-12-12,North,Electronics,Phones,2961.87,172.66,10,0.1,Corporate,Express
+ORD-1367,2023-08-26,East,Clothing,Pants,479.29,-10.11,12,0.3,Corporate,Express
+ORD-1368,2023-12-14,East,Furniture,Sofas,1267.53,258.14,4,0,Corporate,Standard
+ORD-1369,2024-08-12,West,Furniture,Sofas,3377.75,374.44,21,0,Corporate,Same Day
+ORD-1370,2024-04-01,West,Clothing,Pants,441.16,81.71,12,0.3,Consumer,Same Day
+ORD-1371,2024-03-21,East,Furniture,Tables,196.83,50.7,1,0,Home Office,Express
+ORD-1372,2024-10-21,South,Furniture,Sofas,2725.56,151.09,16,0.1,Consumer,Standard
+ORD-1373,2023-08-17,West,Furniture,Bookcases,965.99,62.63,6,0.25,Home Office,Same Day
+ORD-1374,2024-11-26,West,Accessories,Bags,242.22,39.39,4,0.05,Home Office,Same Day
+ORD-1375,2024-02-27,North,Electronics,Cameras,2630.88,653.64,11,0,Consumer,Standard
+ORD-1376,2024-01-21,East,Clothing,Dresses,440.93,59.87,9,0,Home Office,Same Day
+ORD-1377,2023-09-21,North,Electronics,Cameras,2021.87,158.17,8,0.1,Consumer,Standard
+ORD-1378,2024-01-02,West,Clothing,Pants,578.92,128.38,14,0.05,Home Office,Express
+ORD-1379,2024-12-30,East,Clothing,Dresses,1564.1,234.06,19,0.05,Consumer,Standard
+ORD-1380,2024-10-31,North,Clothing,Dresses,945.27,87.35,16,0.3,Home Office,Same Day
+ORD-1381,2023-12-07,West,Electronics,Headphones,1799.24,480.14,3,0.05,Consumer,Same Day
+ORD-1382,2023-08-11,East,Accessories,Belts,67.61,14.44,2,0.1,Corporate,Economy
+ORD-1383,2023-12-28,South,Furniture,Sofas,6062.57,1990.3,17,0,Home Office,Express
+ORD-1384,2023-03-15,West,Accessories,Sunglasses,27.85,4.27,1,0.25,Corporate,Same Day
+ORD-1385,2023-12-09,East,Clothing,Dresses,1762.0,101.0,17,0.15,Consumer,Same Day
+ORD-1386,2024-11-03,East,Furniture,Chairs,4684.78,1163.13,23,0.15,Consumer,Same Day
+ORD-1387,2023-12-06,North,Electronics,Cameras,6231.86,1121.33,24,0.25,Home Office,Express
+ORD-1388,2024-08-05,South,Furniture,Bookcases,1300.51,301.76,7,0,Consumer,Same Day
+ORD-1389,2023-11-16,West,Furniture,Desks,4354.59,448.84,23,0,Corporate,Economy
+ORD-1390,2024-04-15,South,Accessories,Watches,184.37,37.72,5,0,Consumer,Economy
+ORD-1391,2023-08-30,South,Electronics,Headphones,3200.49,610.68,12,0,Home Office,Standard
+ORD-1392,2023-05-12,South,Accessories,Sunglasses,263.92,5.39,7,0.2,Corporate,Express
+ORD-1393,2023-05-24,South,Clothing,Dresses,862.46,72.19,15,0.2,Corporate,Standard
+ORD-1394,2024-02-14,North,Furniture,Bookcases,3089.57,556.53,15,0,Home Office,Express
+ORD-1395,2024-06-23,West,Accessories,Sunglasses,127.75,40.14,3,0,Consumer,Express
+ORD-1396,2024-03-10,West,Electronics,Headphones,6723.35,738.4,22,0.05,Consumer,Economy
+ORD-1397,2024-07-17,North,Clothing,Shoes,200.2,35.54,4,0.15,Consumer,Same Day
+ORD-1398,2024-11-21,West,Electronics,Laptops,1312.3,121.81,3,0.05,Consumer,Same Day
+ORD-1399,2023-09-18,West,Clothing,Dresses,210.39,51.53,3,0,Home Office,Economy
+ORD-1400,2023-04-26,South,Electronics,Cameras,455.07,15.73,2,0.25,Corporate,Express
+ORD-1401,2023-06-18,North,Electronics,Headphones,573.81,29.79,3,0.2,Home Office,Same Day
+ORD-1402,2024-05-09,East,Clothing,Shoes,276.35,65.23,6,0.15,Consumer,Express
+ORD-1403,2024-07-26,East,Furniture,Sofas,3594.69,713.28,25,0.05,Corporate,Standard
+ORD-1404,2023-08-21,North,Accessories,Watches,623.87,141.87,21,0.15,Corporate,Same Day
+ORD-1405,2023-10-05,West,Electronics,Tablets,3815.84,293.2,10,0.2,Corporate,Economy
+ORD-1406,2024-11-14,North,Furniture,Tables,1638.43,293.49,7,0.2,Consumer,Standard
+ORD-1407,2024-03-13,West,Clothing,Shirts,952.66,273.57,17,0,Consumer,Economy
+ORD-1408,2023-05-09,South,Furniture,Sofas,5708.93,1581.57,25,0,Corporate,Express
+ORD-1409,2024-12-19,West,Furniture,Tables,7863.19,962.76,23,0,Consumer,Same Day
+ORD-1410,2024-08-07,East,Accessories,Watches,116.6,22.23,5,0.15,Corporate,Same Day
+ORD-1411,2024-11-30,North,Clothing,Jackets,1848.09,470.67,21,0.05,Consumer,Economy
+ORD-1412,2024-10-20,East,Accessories,Jewelry,184.22,48.75,5,0,Consumer,Same Day
+ORD-1413,2023-09-23,North,Accessories,Watches,129.38,6.53,5,0.2,Consumer,Same Day
+ORD-1414,2023-02-17,West,Furniture,Tables,1995.32,548.95,15,0.1,Corporate,Express
+ORD-1415,2023-05-18,East,Accessories,Bags,411.21,109.5,15,0.1,Consumer,Economy
+ORD-1416,2024-09-17,North,Furniture,Tables,1380.24,185.25,5,0.05,Consumer,Same Day
+ORD-1417,2024-02-27,West,Furniture,Sofas,2785.22,448.11,16,0,Corporate,Standard
+ORD-1418,2023-03-04,South,Clothing,Jackets,777.9,192.0,21,0.15,Consumer,Express
+ORD-1419,2023-04-08,South,Accessories,Watches,845.23,133.6,24,0.2,Consumer,Standard
+ORD-1420,2024-04-04,North,Accessories,Belts,23.13,-0.05,1,0.3,Home Office,Economy
+ORD-1421,2024-07-14,East,Electronics,Tablets,323.11,57.08,1,0,Home Office,Express
+ORD-1422,2024-06-24,East,Furniture,Chairs,483.13,90.3,3,0.25,Corporate,Economy
+ORD-1423,2024-08-24,East,Electronics,Laptops,2321.32,561.74,8,0,Consumer,Standard
+ORD-1424,2024-01-08,East,Clothing,Jackets,404.93,90.47,9,0,Home Office,Economy
+ORD-1425,2023-10-11,North,Furniture,Sofas,5198.67,1377.53,17,0,Corporate,Express
+ORD-1426,2024-05-03,West,Electronics,Cameras,6388.58,1984.26,22,0,Corporate,Express
+ORD-1427,2023-05-08,East,Accessories,Watches,877.87,162.81,21,0,Home Office,Express
+ORD-1428,2023-04-14,South,Accessories,Belts,184.37,4.8,8,0.25,Corporate,Express
+ORD-1429,2024-03-10,West,Electronics,Laptops,2949.57,548.62,10,0.2,Home Office,Same Day
+ORD-1430,2024-07-12,North,Clothing,Shoes,1030.7,71.37,24,0.25,Home Office,Same Day
+ORD-1431,2024-12-08,North,Electronics,Laptops,6700.23,1782.53,24,0.15,Consumer,Same Day
+ORD-1432,2023-10-07,South,Furniture,Bookcases,1244.77,-21.2,7,0.3,Consumer,Same Day
+ORD-1433,2023-04-15,South,Clothing,Jackets,139.24,17.36,4,0.25,Consumer,Standard
+ORD-1434,2023-12-26,East,Clothing,Pants,1786.4,112.47,18,0.1,Consumer,Same Day
+ORD-1435,2023-05-27,North,Electronics,Headphones,2687.07,586.3,9,0.05,Corporate,Same Day
+ORD-1436,2024-07-13,North,Clothing,Shoes,140.53,37.9,3,0.15,Consumer,Standard
+ORD-1437,2023-11-20,South,Accessories,Jewelry,870.86,304.47,19,0,Corporate,Standard
+ORD-1438,2023-12-09,West,Clothing,Shirts,446.58,82.05,7,0.2,Consumer,Express
+ORD-1439,2024-04-30,East,Accessories,Watches,998.59,175.87,24,0,Home Office,Economy
+ORD-1440,2024-10-18,West,Clothing,Pants,1759.21,540.6,21,0,Home Office,Economy
+ORD-1441,2023-09-16,West,Accessories,Belts,134.75,29.34,4,0.1,Consumer,Economy
+ORD-1442,2023-06-23,North,Accessories,Jewelry,40.75,11.09,1,0,Corporate,Economy
+ORD-1443,2023-05-03,West,Accessories,Sunglasses,906.99,288.36,24,0,Consumer,Same Day
+ORD-1444,2024-11-07,East,Clothing,Shoes,708.3,115.11,7,0.05,Corporate,Same Day
+ORD-1445,2023-04-03,South,Furniture,Sofas,1060.28,43.91,7,0.2,Corporate,Standard
+ORD-1446,2023-02-27,North,Clothing,Jackets,1169.57,30.42,23,0.2,Home Office,Same Day
+ORD-1447,2023-07-14,South,Accessories,Sunglasses,85.31,13.21,2,0,Home Office,Standard
+ORD-1448,2024-08-05,North,Furniture,Desks,2658.48,500.68,13,0.15,Home Office,Standard
+ORD-1449,2023-05-09,North,Accessories,Watches,86.47,23.65,2,0,Corporate,Standard
+ORD-1450,2023-12-07,East,Electronics,Headphones,428.97,79.24,1,0.2,Consumer,Economy
+ORD-1451,2023-04-28,North,Accessories,Jewelry,140.22,44.89,5,0,Corporate,Same Day
+ORD-1452,2023-12-09,East,Electronics,Phones,7921.29,1997.65,19,0,Home Office,Same Day
+ORD-1453,2024-10-10,North,Furniture,Sofas,946.63,74.98,5,0.05,Home Office,Standard
+ORD-1454,2024-07-15,West,Electronics,Phones,3716.93,453.71,20,0.3,Consumer,Standard
+ORD-1455,2023-01-23,East,Accessories,Bags,190.67,38.89,9,0.1,Consumer,Economy
+ORD-1456,2023-01-14,South,Electronics,Headphones,2237.49,619.61,14,0.1,Corporate,Express
+ORD-1457,2024-12-11,West,Clothing,Jackets,1895.21,520.2,25,0.1,Home Office,Same Day
+ORD-1458,2023-05-28,North,Furniture,Desks,1417.74,205.63,7,0.05,Consumer,Economy
+ORD-1459,2024-01-23,East,Furniture,Desks,3227.87,144.69,25,0.25,Corporate,Economy
+ORD-1460,2023-11-22,East,Furniture,Chairs,3634.39,617.81,13,0,Consumer,Same Day
+ORD-1461,2024-02-20,East,Clothing,Shoes,1263.53,226.61,23,0.1,Home Office,Express
+ORD-1462,2023-05-31,North,Furniture,Chairs,1626.4,224.03,8,0.1,Consumer,Economy
+ORD-1463,2023-06-08,West,Electronics,Phones,5600.87,1354.16,15,0.05,Home Office,Same Day
+ORD-1464,2023-02-06,North,Furniture,Desks,1252.31,367.08,9,0.1,Home Office,Express
+ORD-1465,2024-03-22,West,Furniture,Tables,342.26,42.38,3,0.3,Corporate,Economy
+ORD-1466,2024-06-09,North,Furniture,Chairs,1451.12,265.13,7,0.15,Corporate,Same Day
+ORD-1467,2024-06-13,West,Accessories,Belts,257.87,38.09,9,0.25,Consumer,Standard
+ORD-1468,2024-11-05,West,Furniture,Tables,3137.28,333.87,15,0.25,Corporate,Express
+ORD-1469,2023-05-25,East,Accessories,Belts,395.54,6.86,13,0.3,Corporate,Same Day
+ORD-1470,2024-08-29,South,Accessories,Bags,299.81,6.36,10,0.25,Corporate,Standard
+ORD-1471,2024-07-03,East,Electronics,Phones,7017.6,1358.49,24,0.05,Home Office,Same Day
+ORD-1472,2023-02-14,East,Accessories,Belts,200.36,68.27,8,0,Consumer,Express
+ORD-1473,2024-05-26,North,Electronics,Cameras,2003.81,456.47,11,0.2,Home Office,Economy
+ORD-1474,2023-02-10,South,Furniture,Chairs,2530.61,433.14,22,0.1,Corporate,Same Day
+ORD-1475,2023-11-03,South,Accessories,Belts,1063.09,21.42,24,0.3,Consumer,Same Day
+ORD-1476,2024-09-05,West,Electronics,Tablets,4855.68,-133.37,19,0.3,Consumer,Same Day
+ORD-1477,2024-03-01,North,Clothing,Shoes,591.88,98.88,12,0.1,Consumer,Economy
+ORD-1478,2024-04-04,North,Accessories,Sunglasses,178.67,35.36,7,0.15,Corporate,Standard
+ORD-1479,2023-10-18,North,Clothing,Jackets,892.5,38.69,17,0.2,Consumer,Express
+ORD-1480,2024-12-25,East,Electronics,Laptops,8149.45,1233.17,25,0.15,Home Office,Same Day
+ORD-1481,2024-09-06,East,Electronics,Laptops,3637.21,491.55,11,0,Home Office,Same Day
+ORD-1482,2024-08-14,South,Accessories,Watches,638.32,55.71,24,0.3,Consumer,Express
+ORD-1483,2024-07-23,East,Furniture,Tables,1186.56,154.7,12,0.25,Corporate,Economy
+ORD-1484,2023-06-16,West,Electronics,Headphones,2105.73,622.98,7,0,Corporate,Economy
+ORD-1485,2023-09-27,North,Furniture,Bookcases,2703.31,558.39,13,0,Consumer,Standard
+ORD-1486,2024-05-12,South,Clothing,Shoes,592.76,133.4,10,0.1,Home Office,Express
+ORD-1487,2024-06-29,South,Electronics,Headphones,5525.8,929.98,21,0.1,Home Office,Same Day
+ORD-1488,2023-09-06,East,Electronics,Laptops,6383.33,982.74,16,0,Corporate,Standard
+ORD-1489,2023-06-03,South,Furniture,Sofas,3845.88,829.99,20,0.2,Corporate,Express
+ORD-1490,2023-06-16,South,Furniture,Tables,3658.41,500.28,19,0.1,Consumer,Same Day
+ORD-1491,2023-02-27,South,Furniture,Chairs,3705.06,1073.87,23,0.05,Home Office,Express
+ORD-1492,2023-02-17,South,Electronics,Headphones,1404.91,453.11,8,0,Consumer,Express
+ORD-1493,2024-03-29,West,Furniture,Desks,1266.36,169.04,13,0.25,Consumer,Standard
+ORD-1494,2023-08-25,East,Clothing,Shirts,873.81,256.56,13,0,Consumer,Same Day
+ORD-1495,2024-10-31,South,Accessories,Bags,475.0,54.19,12,0,Home Office,Standard
+ORD-1496,2024-11-07,North,Furniture,Sofas,2673.66,533.4,13,0.3,Corporate,Express
+ORD-1497,2023-11-11,South,Electronics,Cameras,3706.4,360.23,15,0.1,Home Office,Express
+ORD-1498,2023-09-20,South,Furniture,Desks,4669.13,252.28,23,0.15,Consumer,Standard
+ORD-1499,2023-08-23,South,Accessories,Belts,328.82,101.77,7,0,Consumer,Same Day
+ORD-1500,2024-02-07,East,Electronics,Laptops,884.76,118.16,5,0.3,Home Office,Express

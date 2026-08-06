@@ -80,24 +80,11 @@ def _groq_fallback(prompt: str) -> str:
 
 
 def generate_with_fallback(prompt: str) -> str:
-    """Call Gemini 2.5 Flash with the new google-genai SDK, with Groq as a fallback."""
-    client = _get_client()
-    try:
-        print(f"  Calling model: {MODEL}")
-        response = client.models.generate_content(
-            model=MODEL,
-            contents=prompt,
-        )
-        print(f"  ✓ Response received from Gemini")
-        return response.text
-    except Exception as e:
-        error_str = str(e)
-        if "429" in error_str or "quota" in error_str.lower():
-            print("  Gemini quota/rate limit hit, attempting Groq fallback...")
-            # Try Groq fallback; if it fails, surface a detailed ValueError
-            return _groq_fallback(prompt)
-        # For non-quota errors, keep existing behavior
-        raise
+    """
+    Use Groq directly for all LLM calls.
+    Gemini is currently disabled due to API key issues.
+    """
+    return _groq_fallback(prompt)
 
 
 
