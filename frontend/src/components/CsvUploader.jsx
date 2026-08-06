@@ -1,7 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { Upload, FileSpreadsheet, CheckCircle, XCircle, Loader2 } from 'lucide-react';
 
-const API_BASE = import.meta.env.VITE_API_BASE || 'http://localhost:8000';
+const API_BASE = '/api';
 
 export default function CsvUploader({ onUploadSuccess }) {
   const [isDragging, setIsDragging] = useState(false);
